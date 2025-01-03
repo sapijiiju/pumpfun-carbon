@@ -3,3 +3,4 @@ Update at 2025-01-02T20:19:27 - Add more test coverage
 Update at 2025-01-02T18:28:10 - Update schema for new instruction types
 Update at 2025-01-02T12:57:56 - Fixed swap transaction issue
 Update at 2025-01-02T21:07:17 - Added retry mechanism
+Update at 2025-01-03T19:11:24 - Implement rate limiting for RPC
