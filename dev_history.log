@@ -9,3 +9,4 @@ Update at 2025-01-03T16:45:46 - Update schema for new instruction types
 Update at 2025-01-03T21:57:46 - Added retry mechanism
 Update at 2025-01-04T14:25:06 - Minor bugfix
 Update at 2025-01-04T18:30:55 - Add more test coverage
+Update at 2025-01-05T08:50:58 - Refactored token API
