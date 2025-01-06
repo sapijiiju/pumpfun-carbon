@@ -15,3 +15,4 @@ Update at 2025-01-05T15:32:37 - Optimize memory usage in metrics
 Update at 2025-01-05T18:52:27 - Minor bugfix
 Update at 2025-01-06T19:28:51 - Enhanced pump.fun decoding logic
 Update at 2025-01-06T15:28:14 - Clean up dead code
+Update at 2025-01-06T12:58:46 - Refactored bot logic
