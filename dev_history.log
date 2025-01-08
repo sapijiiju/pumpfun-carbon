@@ -21,3 +21,4 @@ Update at 2025-01-06T16:26:47 - Refactored token API
 Update at 2025-01-06T18:37:22 - WIP: integrating new pump.fun curve
 Update at 2025-01-07T16:35:46 - Fix edge case in transaction decoder
 Update at 2025-01-08T15:10:28 - Refactored bot logic
+Update at 2025-01-08T15:08:34 - Fixed indexing pipeline for accounts
