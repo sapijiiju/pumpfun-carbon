@@ -27,3 +27,4 @@ Update at 2025-01-08T11:26:16 - WIP: integrating new pump.fun curve
 Update at 2025-01-08T09:44:53 - Update schema for new instruction types
 Update at 2025-01-08T15:34:02 - Improved error logging
 Update at 2025-01-08T20:47:49 - Fixed swap transaction issue
+Update at 2025-01-09T18:15:00 - Fixed indexing pipeline for accounts
