@@ -31,3 +31,4 @@ Update at 2025-01-09T18:15:00 - Fixed indexing pipeline for accounts
 Update at 2025-01-09T13:38:00 - Updated dependencies
 Update at 2025-01-09T14:25:16 - Implement rate limiting for RPC
 Update at 2025-01-09T11:12:58 - Updated dependencies
+Update at 2025-01-09T19:37:03 - Fixed swap transaction issue
