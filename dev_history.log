@@ -41,3 +41,4 @@ Update at 2025-01-10T15:01:22 - Enhanced pump.fun decoding logic
 Update at 2025-01-11T14:47:48 - Added retry mechanism
 Update at 2025-01-11T11:33:19 - Optimize memory usage in metrics
 Update at 2025-01-11T08:36:08 - Update schema for new instruction types
+Update at 2025-01-11T10:16:13 - Fix edge case in transaction decoder
