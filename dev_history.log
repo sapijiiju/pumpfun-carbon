@@ -47,3 +47,4 @@ Update at 2025-01-11T13:39:53 - WIP: integrating new pump.fun curve
 Update at 2025-01-11T13:04:24 - Update schema for new instruction types
 Update at 2025-01-11T14:05:42 - Update schema for new instruction types
 Update at 2025-01-12T20:38:50 - Clean up dead code
+Update at 2025-01-13T18:51:46 - Refactored token API
