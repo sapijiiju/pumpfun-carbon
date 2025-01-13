@@ -49,3 +49,4 @@ Update at 2025-01-11T14:05:42 - Update schema for new instruction types
 Update at 2025-01-12T20:38:50 - Clean up dead code
 Update at 2025-01-13T18:51:46 - Refactored token API
 Update at 2025-01-13T20:13:07 - Updated RPC endpoints
+Update at 2025-01-13T19:41:46 - Implement rate limiting for RPC
