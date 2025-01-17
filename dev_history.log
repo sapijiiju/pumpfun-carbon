@@ -72,3 +72,4 @@ Update at 2025-01-16T11:02:45 - Bumped solana/web3.js
 Update at 2025-01-16T17:29:12 - Added retry mechanism
 Update at 2025-01-17T08:12:36 - Refactored bot logic
 Update at 2025-01-17T13:38:26 - Minor bugfix
+Update at 2025-01-17T19:17:39 - Add more test coverage
