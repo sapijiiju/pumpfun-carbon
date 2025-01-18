@@ -77,3 +77,4 @@ Update at 2025-01-17T10:06:11 - Fixed indexing pipeline for accounts
 Update at 2025-01-17T13:06:37 - Update README with pump.fun info
 Update at 2025-01-17T21:28:14 - Fix CI workflow
 Update at 2025-01-17T21:15:40 - Fixed swap transaction issue
+Update at 2025-01-18T15:49:12 - Adjusted slippage tolerance
