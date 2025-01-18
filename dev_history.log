@@ -78,3 +78,4 @@ Update at 2025-01-17T13:06:37 - Update README with pump.fun info
 Update at 2025-01-17T21:28:14 - Fix CI workflow
 Update at 2025-01-17T21:15:40 - Fixed swap transaction issue
 Update at 2025-01-18T15:49:12 - Adjusted slippage tolerance
+Update at 2025-01-18T20:49:10 - Add more test coverage
