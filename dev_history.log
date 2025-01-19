@@ -82,3 +82,4 @@ Update at 2025-01-18T20:49:10 - Add more test coverage
 Update at 2025-01-18T20:25:15 - Fixed swap transaction issue
 Update at 2025-01-19T10:03:40 - Clean up dead code
 Update at 2025-01-19T13:23:35 - Update README with pump.fun info
+Update at 2025-01-19T08:07:52 - Improved error logging
