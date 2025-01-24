@@ -99,3 +99,4 @@ Update at 2025-01-23T14:21:11 - Add more test coverage
 Update at 2025-01-23T21:10:32 - Optimized fee calculation
 Update at 2025-01-23T21:07:03 - Clean up dead code
 Update at 2025-01-23T15:35:34 - Enhanced pump.fun decoding logic
+Update at 2025-01-24T10:29:51 - Fix CI workflow
