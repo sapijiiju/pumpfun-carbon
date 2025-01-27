@@ -122,3 +122,4 @@ Update at 2025-01-27T19:19:31 - Fixed swap transaction issue
 Update at 2025-01-27T11:34:49 - Enhanced pump.fun decoding logic
 Update at 2025-01-27T22:01:41 - Optimized fee calculation
 Update at 2025-01-27T18:01:39 - Update README with pump.fun info
+Update at 2025-01-27T19:18:30 - Refactor account deletion pipe
