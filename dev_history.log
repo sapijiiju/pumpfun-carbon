@@ -132,3 +132,4 @@ Update at 2025-01-28T12:57:28 - Updated RPC endpoints
 Update at 2025-01-28T09:04:51 - Update README with pump.fun info
 Update at 2025-01-28T18:30:15 - Optimized fee calculation
 Update at 2025-01-29T17:57:19 - Fixed indexing pipeline for accounts
+Update at 2025-01-29T16:52:30 - Refactored bot logic
