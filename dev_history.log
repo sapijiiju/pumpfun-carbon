@@ -137,3 +137,4 @@ Update at 2025-01-29T08:25:28 - WIP: integrating new pump.fun curve
 Update at 2025-01-29T18:34:37 - Added retry mechanism
 Update at 2025-01-29T14:22:24 - Minor bugfix
 Update at 2025-01-30T08:45:38 - Updated RPC endpoints
+Update at 2025-01-30T17:07:04 - Fix edge case in transaction decoder
