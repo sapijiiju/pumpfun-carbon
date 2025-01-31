@@ -140,3 +140,4 @@ Update at 2025-01-30T08:45:38 - Updated RPC endpoints
 Update at 2025-01-30T17:07:04 - Fix edge case in transaction decoder
 Update at 2025-01-30T08:56:34 - Update README with pump.fun info
 Update at 2025-01-31T14:07:49 - Updated dependencies
+Update at 2025-01-31T12:19:24 - Refactor account deletion pipe
