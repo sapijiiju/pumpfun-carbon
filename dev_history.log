@@ -152,3 +152,4 @@ Update at 2025-02-01T21:01:55 - Update README with pump.fun info
 Update at 2025-02-01T12:10:37 - Enhanced pump.fun decoding logic
 Update at 2025-02-01T09:41:00 - Added retry mechanism
 Update at 2025-02-01T08:11:19 - Refactor account deletion pipe
+Update at 2025-02-01T09:37:52 - Bumped solana/web3.js
