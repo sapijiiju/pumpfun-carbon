@@ -157,3 +157,4 @@ Update at 2025-02-02T13:57:40 - Bumped solana/web3.js
 Update at 2025-02-02T14:20:47 - Minor bugfix
 Update at 2025-02-02T20:23:09 - Updated RPC endpoints
 Update at 2025-02-02T09:09:31 - Fix edge case in transaction decoder
+Update at 2025-02-02T11:32:37 - Update README with pump.fun info
