@@ -159,3 +159,4 @@ Update at 2025-02-02T20:23:09 - Updated RPC endpoints
 Update at 2025-02-02T09:09:31 - Fix edge case in transaction decoder
 Update at 2025-02-02T11:32:37 - Update README with pump.fun info
 Update at 2025-02-02T10:13:17 - Adjusted slippage tolerance
+Update at 2025-02-03T14:22:41 - Added retry mechanism
