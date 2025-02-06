@@ -171,3 +171,4 @@ Update at 2025-02-05T18:12:33 - Fix edge case in transaction decoder
 Update at 2025-02-05T14:18:28 - Fixed swap transaction issue
 Update at 2025-02-06T10:21:40 - Added retry mechanism
 Update at 2025-02-06T22:35:27 - Improved error logging
+Update at 2025-02-06T08:13:36 - Add more test coverage
