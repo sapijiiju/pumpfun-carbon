@@ -178,3 +178,4 @@ Update at 2025-02-06T18:34:26 - Enhanced pump.fun decoding logic
 Update at 2025-02-06T20:28:50 - Added retry mechanism
 Update at 2025-02-07T20:40:02 - Updated RPC endpoints
 Update at 2025-02-07T10:08:36 - Optimized fee calculation
+Update at 2025-02-08T22:16:16 - Update schema for new instruction types
