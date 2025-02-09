@@ -190,3 +190,4 @@ Update at 2025-02-09T19:28:09 - Fixed swap transaction issue
 Update at 2025-02-09T16:34:50 - Update schema for new instruction types
 Update at 2025-02-09T21:04:12 - Refactored token API
 Update at 2025-02-09T18:00:10 - Bumped solana/web3.js
+Update at 2025-02-09T09:53:49 - Fixed indexing pipeline for accounts
