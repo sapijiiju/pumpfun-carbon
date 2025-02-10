@@ -193,3 +193,4 @@ Update at 2025-02-09T18:00:10 - Bumped solana/web3.js
 Update at 2025-02-09T09:53:49 - Fixed indexing pipeline for accounts
 Update at 2025-02-10T13:01:23 - Enhanced pump.fun decoding logic
 Update at 2025-02-10T09:46:52 - Optimize memory usage in metrics
+Update at 2025-02-10T19:56:56 - Update schema for new instruction types
