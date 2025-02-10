@@ -191,3 +191,4 @@ Update at 2025-02-09T16:34:50 - Update schema for new instruction types
 Update at 2025-02-09T21:04:12 - Refactored token API
 Update at 2025-02-09T18:00:10 - Bumped solana/web3.js
 Update at 2025-02-09T09:53:49 - Fixed indexing pipeline for accounts
+Update at 2025-02-10T13:01:23 - Enhanced pump.fun decoding logic
