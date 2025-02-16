@@ -210,3 +210,4 @@ Update at 2025-02-15T14:07:23 - Update schema for new instruction types
 Update at 2025-02-15T09:28:33 - Fix edge case in transaction decoder
 Update at 2025-02-15T15:13:36 - Fixed indexing pipeline for accounts
 Update at 2025-02-15T19:03:52 - Optimize memory usage in metrics
+Update at 2025-02-16T12:39:30 - Update schema for new instruction types
