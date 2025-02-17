@@ -212,3 +212,4 @@ Update at 2025-02-15T15:13:36 - Fixed indexing pipeline for accounts
 Update at 2025-02-15T19:03:52 - Optimize memory usage in metrics
 Update at 2025-02-16T12:39:30 - Update schema for new instruction types
 Update at 2025-02-17T15:48:15 - WIP: integrating new pump.fun curve
+Update at 2025-02-17T15:21:54 - Optimized fee calculation
