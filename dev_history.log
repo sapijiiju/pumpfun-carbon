@@ -217,3 +217,4 @@ Update at 2025-02-17T21:17:53 - Fix CI workflow
 Update at 2025-02-17T12:26:49 - Clean up dead code
 Update at 2025-02-17T21:53:45 - Minor bugfix
 Update at 2025-02-18T13:40:29 - Bumped solana/web3.js
+Update at 2025-02-18T13:47:32 - Update schema for new instruction types
