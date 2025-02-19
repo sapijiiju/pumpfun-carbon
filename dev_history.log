@@ -223,3 +223,4 @@ Update at 2025-02-18T11:54:03 - Minor bugfix
 Update at 2025-02-18T11:36:25 - Optimized fee calculation
 Update at 2025-02-19T18:39:44 - Add more test coverage
 Update at 2025-02-19T22:44:21 - Minor bugfix
+Update at 2025-02-19T11:33:07 - Refactor account deletion pipe
