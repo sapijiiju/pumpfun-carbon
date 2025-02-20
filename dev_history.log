@@ -227,3 +227,4 @@ Update at 2025-02-19T11:33:07 - Refactor account deletion pipe
 Update at 2025-02-19T20:39:24 - Optimize memory usage in metrics
 Update at 2025-02-19T19:21:10 - Fix CI workflow
 Update at 2025-02-19T08:39:19 - Refactored token API
+Update at 2025-02-20T15:12:53 - Optimize memory usage in metrics
