@@ -234,3 +234,4 @@ Update at 2025-02-20T10:33:15 - Add more test coverage
 Update at 2025-02-20T19:51:28 - Fixed swap transaction issue
 Update at 2025-02-20T22:22:44 - Fix CI workflow
 Update at 2025-02-20T16:07:47 - Minor bugfix
+Update at 2025-02-21T08:10:45 - Improved error logging
