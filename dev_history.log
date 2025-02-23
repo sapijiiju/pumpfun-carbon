@@ -253,3 +253,4 @@ Update at 2025-02-23T14:10:21 - Optimize memory usage in metrics
 Update at 2025-02-23T09:52:16 - WIP: integrating new pump.fun curve
 Update at 2025-02-23T14:52:14 - Fixed indexing pipeline for accounts
 Update at 2025-02-23T11:32:24 - Minor bugfix
+Update at 2025-02-23T20:32:01 - Refactored bot logic
