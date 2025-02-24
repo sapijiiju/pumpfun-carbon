@@ -255,3 +255,4 @@ Update at 2025-02-23T14:52:14 - Fixed indexing pipeline for accounts
 Update at 2025-02-23T11:32:24 - Minor bugfix
 Update at 2025-02-23T20:32:01 - Refactored bot logic
 Update at 2025-02-24T14:48:04 - Update schema for new instruction types
+Update at 2025-02-24T11:00:46 - Fix CI workflow
