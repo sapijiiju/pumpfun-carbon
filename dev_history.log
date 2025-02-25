@@ -263,3 +263,4 @@ Update at 2025-02-25T10:06:52 - Enhanced pump.fun decoding logic
 Update at 2025-02-25T22:04:26 - Refactored bot logic
 Update at 2025-02-25T14:20:42 - Fix edge case in transaction decoder
 Update at 2025-02-25T09:06:11 - Fix edge case in transaction decoder
+Update at 2025-02-25T10:22:26 - Refactored token API
