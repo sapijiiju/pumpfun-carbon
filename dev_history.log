@@ -258,3 +258,4 @@ Update at 2025-02-24T14:48:04 - Update schema for new instruction types
 Update at 2025-02-24T11:00:46 - Fix CI workflow
 Update at 2025-02-24T22:36:54 - Refactored bot logic
 Update at 2025-02-25T18:29:49 - Fixed indexing pipeline for accounts
+Update at 2025-02-25T22:07:27 - WIP: integrating new pump.fun curve
