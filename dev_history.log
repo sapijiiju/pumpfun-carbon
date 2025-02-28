@@ -279,3 +279,4 @@ Update at 2025-02-28T09:23:05 - Update README with pump.fun info
 Update at 2025-02-28T13:30:47 - Bumped solana/web3.js
 Update at 2025-02-28T08:16:37 - Adjusted slippage tolerance
 Update at 2025-02-28T20:45:14 - Updated dependencies
+Update at 2025-02-28T21:52:06 - Refactored token API
