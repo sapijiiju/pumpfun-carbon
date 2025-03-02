@@ -285,3 +285,4 @@ Update at 2025-03-01T15:13:35 - Fixed indexing pipeline for accounts
 Update at 2025-03-01T11:07:43 - Refactored token API
 Update at 2025-03-01T22:05:12 - Added retry mechanism
 Update at 2025-03-02T16:00:09 - Updated RPC endpoints
+Update at 2025-03-02T16:06:57 - Update schema for new instruction types
