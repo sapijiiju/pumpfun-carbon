@@ -300,3 +300,4 @@ Update at 2025-03-04T20:00:42 - Optimized fee calculation
 Update at 2025-03-04T17:11:31 - Add more test coverage
 Update at 2025-03-04T10:48:54 - Fixed swap transaction issue
 Update at 2025-03-04T10:08:12 - WIP: integrating new pump.fun curve
+Update at 2025-03-04T14:01:55 - Enhanced pump.fun decoding logic
