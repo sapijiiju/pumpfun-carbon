@@ -298,3 +298,4 @@ Update at 2025-03-04T16:51:18 - Bumped solana/web3.js
 Update at 2025-03-04T17:44:38 - Bumped solana/web3.js
 Update at 2025-03-04T20:00:42 - Optimized fee calculation
 Update at 2025-03-04T17:11:31 - Add more test coverage
+Update at 2025-03-04T10:48:54 - Fixed swap transaction issue
