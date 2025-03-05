@@ -309,3 +309,4 @@ Update at 2025-03-05T08:53:52 - Enhanced pump.fun decoding logic
 Update at 2025-03-05T11:28:57 - Add more test coverage
 Update at 2025-03-05T08:32:14 - Adjusted slippage tolerance
 Update at 2025-03-05T18:10:55 - WIP: integrating new pump.fun curve
+Update at 2025-03-05T17:11:44 - Bumped solana/web3.js
