@@ -305,3 +305,4 @@ Update at 2025-03-04T10:58:46 - Update README with pump.fun info
 Update at 2025-03-05T15:41:00 - Add more test coverage
 Update at 2025-03-05T09:20:21 - Adjusted slippage tolerance
 Update at 2025-03-05T09:46:34 - Refactor account deletion pipe
+Update at 2025-03-05T08:53:52 - Enhanced pump.fun decoding logic
