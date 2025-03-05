@@ -302,3 +302,4 @@ Update at 2025-03-04T10:48:54 - Fixed swap transaction issue
 Update at 2025-03-04T10:08:12 - WIP: integrating new pump.fun curve
 Update at 2025-03-04T14:01:55 - Enhanced pump.fun decoding logic
 Update at 2025-03-04T10:58:46 - Update README with pump.fun info
+Update at 2025-03-05T15:41:00 - Add more test coverage
