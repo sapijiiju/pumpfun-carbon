@@ -317,3 +317,4 @@ Update at 2025-03-06T20:11:23 - Adjusted slippage tolerance
 Update at 2025-03-06T10:49:45 - Fixed swap transaction issue
 Update at 2025-03-06T12:33:58 - Bumped solana/web3.js
 Update at 2025-03-06T09:49:11 - Refactored bot logic
+Update at 2025-03-06T13:48:00 - Improved error logging
