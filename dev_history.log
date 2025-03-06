@@ -313,3 +313,4 @@ Update at 2025-03-05T17:11:44 - Bumped solana/web3.js
 Update at 2025-03-06T19:54:57 - Added retry mechanism
 Update at 2025-03-06T18:07:30 - Update README with pump.fun info
 Update at 2025-03-06T09:43:22 - Enhanced pump.fun decoding logic
+Update at 2025-03-06T20:11:23 - Adjusted slippage tolerance
