@@ -336,3 +336,4 @@ Update at 2025-03-09T09:51:31 - Update schema for new instruction types
 Update at 2025-03-09T11:58:26 - Updated RPC endpoints
 Update at 2025-03-09T15:17:19 - Optimize memory usage in metrics
 Update at 2025-03-09T13:35:14 - Fixed indexing pipeline for accounts
+Update at 2025-03-10T15:58:39 - Update README with pump.fun info
