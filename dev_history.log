@@ -339,3 +339,4 @@ Update at 2025-03-09T13:35:14 - Fixed indexing pipeline for accounts
 Update at 2025-03-10T15:58:39 - Update README with pump.fun info
 Update at 2025-03-10T17:10:07 - Implement rate limiting for RPC
 Update at 2025-03-10T12:28:21 - Added retry mechanism
+Update at 2025-03-10T22:41:53 - Refactored bot logic
