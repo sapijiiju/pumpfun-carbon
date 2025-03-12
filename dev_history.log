@@ -346,3 +346,4 @@ Update at 2025-03-11T10:11:27 - Implement rate limiting for RPC
 Update at 2025-03-12T20:49:21 - Enhanced pump.fun decoding logic
 Update at 2025-03-12T15:16:29 - Fix CI workflow
 Update at 2025-03-12T11:44:10 - Update schema for new instruction types
+Update at 2025-03-12T08:10:36 - Refactored bot logic
