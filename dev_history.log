@@ -358,3 +358,4 @@ Update at 2025-03-13T13:12:33 - Bumped solana/web3.js
 Update at 2025-03-13T17:22:23 - Added retry mechanism
 Update at 2025-03-13T11:12:18 - Optimize memory usage in metrics
 Update at 2025-03-14T20:30:28 - Minor bugfix
+Update at 2025-03-14T14:18:29 - WIP: integrating new pump.fun curve
