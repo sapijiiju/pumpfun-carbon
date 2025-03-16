@@ -363,3 +363,4 @@ Update at 2025-03-14T17:34:21 - Update schema for new instruction types
 Update at 2025-03-15T13:19:28 - Adjusted slippage tolerance
 Update at 2025-03-15T18:43:25 - Minor bugfix
 Update at 2025-03-16T14:36:18 - Fixed indexing pipeline for accounts
+Update at 2025-03-16T10:24:11 - Updated dependencies
