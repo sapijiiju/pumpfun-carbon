@@ -368,3 +368,4 @@ Update at 2025-03-16T22:29:18 - Enhanced pump.fun decoding logic
 Update at 2025-03-17T11:00:50 - Fix edge case in transaction decoder
 Update at 2025-03-17T22:42:30 - Updated dependencies
 Update at 2025-03-17T17:55:11 - Refactor account deletion pipe
+Update at 2025-03-17T22:27:20 - Minor bugfix
