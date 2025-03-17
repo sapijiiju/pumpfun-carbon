@@ -365,3 +365,4 @@ Update at 2025-03-15T18:43:25 - Minor bugfix
 Update at 2025-03-16T14:36:18 - Fixed indexing pipeline for accounts
 Update at 2025-03-16T10:24:11 - Updated dependencies
 Update at 2025-03-16T22:29:18 - Enhanced pump.fun decoding logic
+Update at 2025-03-17T11:00:50 - Fix edge case in transaction decoder
