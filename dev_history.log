@@ -377,3 +377,4 @@ Update at 2025-03-19T09:11:52 - Optimize memory usage in metrics
 Update at 2025-03-19T22:17:54 - Updated dependencies
 Update at 2025-03-19T21:23:46 - Fix edge case in transaction decoder
 Update at 2025-03-19T13:28:30 - Bumped solana/web3.js
+Update at 2025-03-19T19:14:16 - Update README with pump.fun info
