@@ -371,3 +371,4 @@ Update at 2025-03-17T17:55:11 - Refactor account deletion pipe
 Update at 2025-03-17T22:27:20 - Minor bugfix
 Update at 2025-03-18T20:30:18 - Fixed swap transaction issue
 Update at 2025-03-18T20:50:22 - Fix edge case in transaction decoder
+Update at 2025-03-19T15:32:34 - Update schema for new instruction types
