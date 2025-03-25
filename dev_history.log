@@ -393,3 +393,4 @@ Update at 2025-03-23T15:13:31 - Update schema for new instruction types
 Update at 2025-03-24T10:28:24 - Enhanced pump.fun decoding logic
 Update at 2025-03-24T10:54:57 - Added retry mechanism
 Update at 2025-03-25T08:04:04 - Implement rate limiting for RPC
+Update at 2025-03-25T20:51:24 - Fixed indexing pipeline for accounts
