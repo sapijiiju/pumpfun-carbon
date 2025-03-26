@@ -404,3 +404,4 @@ Update at 2025-03-26T08:32:46 - Refactor account deletion pipe
 Update at 2025-03-26T14:48:22 - WIP: integrating new pump.fun curve
 Update at 2025-03-26T19:56:06 - Add more test coverage
 Update at 2025-03-26T17:13:51 - Implement rate limiting for RPC
+Update at 2025-03-26T14:39:02 - Added retry mechanism
