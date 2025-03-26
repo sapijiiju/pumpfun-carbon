@@ -400,3 +400,4 @@ Update at 2025-03-25T20:46:54 - Added retry mechanism
 Update at 2025-03-25T17:10:16 - Updated RPC endpoints
 Update at 2025-03-26T15:56:36 - Added retry mechanism
 Update at 2025-03-26T14:03:03 - Updated RPC endpoints
+Update at 2025-03-26T08:32:46 - Refactor account deletion pipe
