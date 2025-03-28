@@ -415,3 +415,4 @@ Update at 2025-03-27T13:47:09 - Update schema for new instruction types
 Update at 2025-03-27T10:21:31 - Update schema for new instruction types
 Update at 2025-03-28T22:43:18 - Refactored token API
 Update at 2025-03-28T18:55:03 - Refactored bot logic
+Update at 2025-03-28T12:05:55 - Adjusted slippage tolerance
