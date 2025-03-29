@@ -420,3 +420,4 @@ Update at 2025-03-28T10:44:38 - Fix edge case in transaction decoder
 Update at 2025-03-29T15:39:58 - Minor bugfix
 Update at 2025-03-29T22:41:04 - Fix CI workflow
 Update at 2025-03-29T18:11:21 - Minor bugfix
+Update at 2025-03-29T12:48:51 - Updated RPC endpoints
