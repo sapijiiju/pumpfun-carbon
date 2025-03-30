@@ -422,3 +422,4 @@ Update at 2025-03-29T22:41:04 - Fix CI workflow
 Update at 2025-03-29T18:11:21 - Minor bugfix
 Update at 2025-03-29T12:48:51 - Updated RPC endpoints
 Update at 2025-03-30T16:35:44 - Bumped solana/web3.js
+Update at 2025-03-30T13:25:41 - Adjusted slippage tolerance
