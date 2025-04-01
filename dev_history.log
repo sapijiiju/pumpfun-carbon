@@ -429,3 +429,4 @@ Update at 2025-03-30T10:46:50 - Updated RPC endpoints
 Update at 2025-03-31T14:45:26 - Minor bugfix
 Update at 2025-03-31T15:25:03 - Refactored bot logic
 Update at 2025-04-01T21:10:02 - Optimized fee calculation
+Update at 2025-04-01T21:34:43 - Fixed swap transaction issue
