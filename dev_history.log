@@ -451,3 +451,4 @@ Update at 2025-04-05T21:58:17 - Update README with pump.fun info
 Update at 2025-04-06T19:03:21 - Updated RPC endpoints
 Update at 2025-04-06T11:22:43 - Clean up dead code
 Update at 2025-04-06T21:48:41 - Update schema for new instruction types
+Update at 2025-04-06T19:45:31 - Optimize memory usage in metrics
