@@ -462,3 +462,4 @@ Update at 2025-04-07T16:54:23 - Clean up dead code
 Update at 2025-04-07T09:38:51 - Fixed swap transaction issue
 Update at 2025-04-07T11:40:45 - Refactored token API
 Update at 2025-04-07T08:25:17 - Clean up dead code
+Update at 2025-04-08T18:34:31 - Improved error logging
