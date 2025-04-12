@@ -473,3 +473,4 @@ Update at 2025-04-11T22:57:17 - Updated dependencies
 Update at 2025-04-11T11:43:52 - Enhanced pump.fun decoding logic
 Update at 2025-04-11T18:06:18 - WIP: integrating new pump.fun curve
 Update at 2025-04-12T18:38:16 - Fixed indexing pipeline for accounts
+Update at 2025-04-12T09:37:15 - Add more test coverage
