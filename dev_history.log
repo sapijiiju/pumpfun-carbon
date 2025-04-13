@@ -477,3 +477,4 @@ Update at 2025-04-12T09:37:15 - Add more test coverage
 Update at 2025-04-12T08:20:45 - Optimized fee calculation
 Update at 2025-04-13T18:32:00 - Optimized fee calculation
 Update at 2025-04-13T15:31:12 - Implement rate limiting for RPC
+Update at 2025-04-13T19:50:39 - WIP: integrating new pump.fun curve
