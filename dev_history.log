@@ -483,3 +483,4 @@ Update at 2025-04-14T09:30:34 - WIP: integrating new pump.fun curve
 Update at 2025-04-14T16:34:41 - Refactored bot logic
 Update at 2025-04-14T19:20:47 - Enhanced pump.fun decoding logic
 Update at 2025-04-14T22:14:42 - Improved error logging
+Update at 2025-04-14T16:35:30 - Add more test coverage
