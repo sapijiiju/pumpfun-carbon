@@ -505,3 +505,4 @@ Update at 2025-04-19T17:00:19 - Optimize memory usage in metrics
 Update at 2025-04-19T21:47:02 - WIP: integrating new pump.fun curve
 Update at 2025-04-19T11:00:47 - Fixed swap transaction issue
 Update at 2025-04-19T10:47:00 - Added retry mechanism
+Update at 2025-04-20T18:43:55 - Add more test coverage
