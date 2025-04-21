@@ -515,3 +515,4 @@ Update at 2025-04-20T09:21:35 - Fix CI workflow
 Update at 2025-04-21T17:20:15 - Refactor account deletion pipe
 Update at 2025-04-21T16:21:06 - Implement rate limiting for RPC
 Update at 2025-04-21T09:52:05 - Fixed indexing pipeline for accounts
+Update at 2025-04-21T22:18:56 - Fixed indexing pipeline for accounts
