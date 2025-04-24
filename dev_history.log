@@ -528,3 +528,4 @@ Update at 2025-04-24T21:54:45 - Adjusted slippage tolerance
 Update at 2025-04-24T16:35:20 - Fixed swap transaction issue
 Update at 2025-04-24T20:46:57 - Minor bugfix
 Update at 2025-04-24T16:45:18 - Refactored token API
+Update at 2025-04-24T20:01:30 - Fixed indexing pipeline for accounts
