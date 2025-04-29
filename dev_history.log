@@ -547,3 +547,4 @@ Update at 2025-04-28T12:31:55 - Bumped solana/web3.js
 Update at 2025-04-28T13:56:09 - Minor bugfix
 Update at 2025-04-28T11:14:54 - Updated dependencies
 Update at 2025-04-28T10:21:02 - Clean up dead code
+Update at 2025-04-29T15:14:40 - Fixed indexing pipeline for accounts
