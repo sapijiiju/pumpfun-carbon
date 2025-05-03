@@ -560,3 +560,4 @@ Update at 2025-05-02T16:27:33 - Updated dependencies
 Update at 2025-05-02T15:50:01 - Fixed swap transaction issue
 Update at 2025-05-02T15:16:05 - Refactored bot logic
 Update at 2025-05-02T13:29:28 - Improved error logging
+Update at 2025-05-03T19:54:48 - Refactored token API
