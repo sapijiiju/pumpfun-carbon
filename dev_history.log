@@ -573,3 +573,4 @@ Update at 2025-05-04T17:52:24 - Optimized fee calculation
 Update at 2025-05-05T10:23:41 - Refactored bot logic
 Update at 2025-05-05T21:38:08 - Fix CI workflow
 Update at 2025-05-05T15:34:33 - Added retry mechanism
+Update at 2025-05-06T19:47:36 - WIP: integrating new pump.fun curve
