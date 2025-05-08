@@ -579,3 +579,4 @@ Update at 2025-05-06T13:27:56 - Optimized fee calculation
 Update at 2025-05-06T08:41:45 - Improved error logging
 Update at 2025-05-07T12:27:49 - Adjusted slippage tolerance
 Update at 2025-05-07T08:55:50 - Added retry mechanism
+Update at 2025-05-08T09:18:20 - Update schema for new instruction types
