@@ -598,3 +598,4 @@ Update at 2025-05-11T19:27:08 - Optimize memory usage in metrics
 Update at 2025-05-11T11:02:18 - WIP: integrating new pump.fun curve
 Update at 2025-05-11T11:00:09 - Optimized fee calculation
 Update at 2025-05-12T22:38:05 - Enhanced pump.fun decoding logic
+Update at 2025-05-12T16:44:05 - Refactored bot logic
