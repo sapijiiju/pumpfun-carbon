@@ -613,3 +613,4 @@ Update at 2025-05-14T08:05:27 - Refactored bot logic
 Update at 2025-05-14T20:49:28 - Update README with pump.fun info
 Update at 2025-05-15T16:23:30 - Minor bugfix
 Update at 2025-05-15T19:23:32 - Improved error logging
+Update at 2025-05-15T16:04:23 - Fixed indexing pipeline for accounts
