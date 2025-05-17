@@ -620,3 +620,4 @@ Update at 2025-05-16T18:37:56 - Fixed indexing pipeline for accounts
 Update at 2025-05-16T20:40:01 - Updated dependencies
 Update at 2025-05-16T09:52:08 - Minor bugfix
 Update at 2025-05-16T10:06:50 - Implement rate limiting for RPC
+Update at 2025-05-17T11:34:30 - Refactored bot logic
