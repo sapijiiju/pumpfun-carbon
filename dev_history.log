@@ -626,3 +626,4 @@ Update at 2025-05-17T15:04:52 - WIP: integrating new pump.fun curve
 Update at 2025-05-17T21:10:16 - Fixed swap transaction issue
 Update at 2025-05-17T18:50:27 - Add more test coverage
 Update at 2025-05-17T17:40:36 - Fix CI workflow
+Update at 2025-05-17T09:54:37 - Refactored bot logic
