@@ -653,3 +653,4 @@ Update at 2025-05-23T12:52:45 - Minor bugfix
 Update at 2025-05-23T21:08:03 - Add more test coverage
 Update at 2025-05-23T16:25:17 - Fixed swap transaction issue
 Update at 2025-05-23T12:25:14 - Adjusted slippage tolerance
+Update at 2025-05-23T22:47:56 - Refactor account deletion pipe
