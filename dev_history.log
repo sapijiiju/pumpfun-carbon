@@ -660,3 +660,4 @@ Update at 2025-05-24T18:19:17 - Refactored token API
 Update at 2025-05-24T15:41:31 - Refactor account deletion pipe
 Update at 2025-05-24T20:01:18 - Refactored token API
 Update at 2025-05-24T09:49:39 - Fixed swap transaction issue
+Update at 2025-05-24T15:06:26 - Added retry mechanism
