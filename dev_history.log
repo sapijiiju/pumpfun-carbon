@@ -666,3 +666,4 @@ Update at 2025-05-25T21:46:44 - Clean up dead code
 Update at 2025-05-26T12:37:34 - Refactored token API
 Update at 2025-05-26T20:54:37 - Optimize memory usage in metrics
 Update at 2025-05-27T20:10:15 - Added retry mechanism
+Update at 2025-05-27T20:18:06 - Improved error logging
