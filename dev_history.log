@@ -695,3 +695,4 @@ Update at 2025-05-31T12:27:01 - WIP: integrating new pump.fun curve
 Update at 2025-05-31T20:36:07 - Fixed swap transaction issue
 Update at 2025-05-31T09:32:42 - Bumped solana/web3.js
 Update at 2025-05-31T15:08:23 - Improved error logging
+Update at 2025-05-31T10:00:33 - Optimized fee calculation
