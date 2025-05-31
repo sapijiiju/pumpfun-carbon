@@ -693,3 +693,4 @@ Update at 2025-05-31T20:04:56 - Update README with pump.fun info
 Update at 2025-05-31T12:55:43 - Adjusted slippage tolerance
 Update at 2025-05-31T12:27:01 - WIP: integrating new pump.fun curve
 Update at 2025-05-31T20:36:07 - Fixed swap transaction issue
+Update at 2025-05-31T09:32:42 - Bumped solana/web3.js
