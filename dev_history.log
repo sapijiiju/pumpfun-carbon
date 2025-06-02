@@ -709,3 +709,4 @@ Update at 2025-06-02T12:33:04 - Added retry mechanism
 Update at 2025-06-02T10:10:34 - Bumped solana/web3.js
 Update at 2025-06-02T12:14:02 - Refactored bot logic
 Update at 2025-06-02T19:21:12 - WIP: integrating new pump.fun curve
+Update at 2025-06-02T22:46:35 - Clean up dead code
