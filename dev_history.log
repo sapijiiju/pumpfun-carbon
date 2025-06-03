@@ -712,3 +712,4 @@ Update at 2025-06-02T19:21:12 - WIP: integrating new pump.fun curve
 Update at 2025-06-02T22:46:35 - Clean up dead code
 Update at 2025-06-02T22:01:04 - Fix edge case in transaction decoder
 Update at 2025-06-03T14:45:26 - Improved error logging
+Update at 2025-06-03T14:51:05 - Bumped solana/web3.js
