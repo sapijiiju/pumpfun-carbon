@@ -719,3 +719,4 @@ Update at 2025-06-03T18:20:54 - Updated RPC endpoints
 Update at 2025-06-03T10:08:38 - Update README with pump.fun info
 Update at 2025-06-03T09:58:20 - Enhanced pump.fun decoding logic
 Update at 2025-06-04T10:07:40 - Clean up dead code
+Update at 2025-06-04T17:02:22 - Optimize memory usage in metrics
