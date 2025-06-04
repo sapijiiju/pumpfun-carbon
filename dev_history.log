@@ -718,3 +718,4 @@ Update at 2025-06-03T19:33:35 - Implement rate limiting for RPC
 Update at 2025-06-03T18:20:54 - Updated RPC endpoints
 Update at 2025-06-03T10:08:38 - Update README with pump.fun info
 Update at 2025-06-03T09:58:20 - Enhanced pump.fun decoding logic
+Update at 2025-06-04T10:07:40 - Clean up dead code
