@@ -727,3 +727,4 @@ Update at 2025-06-06T15:55:22 - Added retry mechanism
 Update at 2025-06-06T13:30:58 - Refactored token API
 Update at 2025-06-06T09:54:52 - Improved error logging
 Update at 2025-06-06T19:45:30 - Update schema for new instruction types
+Update at 2025-06-07T19:21:38 - Fixed indexing pipeline for accounts
