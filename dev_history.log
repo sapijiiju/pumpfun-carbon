@@ -734,3 +734,4 @@ Update at 2025-06-09T08:00:15 - Added retry mechanism
 Update at 2025-06-09T13:37:02 - Updated dependencies
 Update at 2025-06-09T13:24:18 - Adjusted slippage tolerance
 Update at 2025-06-09T21:55:05 - Clean up dead code
+Update at 2025-06-09T20:58:43 - Fixed indexing pipeline for accounts
