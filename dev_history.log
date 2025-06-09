@@ -732,3 +732,4 @@ Update at 2025-06-07T14:57:48 - Enhanced pump.fun decoding logic
 Update at 2025-06-08T17:37:27 - Added retry mechanism
 Update at 2025-06-09T08:00:15 - Added retry mechanism
 Update at 2025-06-09T13:37:02 - Updated dependencies
+Update at 2025-06-09T13:24:18 - Adjusted slippage tolerance
