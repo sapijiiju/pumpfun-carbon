@@ -737,3 +737,4 @@ Update at 2025-06-09T21:55:05 - Clean up dead code
 Update at 2025-06-09T20:58:43 - Fixed indexing pipeline for accounts
 Update at 2025-06-10T08:40:03 - Optimized fee calculation
 Update at 2025-06-10T08:02:56 - Fixed swap transaction issue
+Update at 2025-06-11T15:11:34 - Fixed indexing pipeline for accounts
