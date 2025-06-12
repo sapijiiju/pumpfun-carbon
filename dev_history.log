@@ -744,3 +744,4 @@ Update at 2025-06-11T17:04:31 - Fixed indexing pipeline for accounts
 Update at 2025-06-11T11:06:54 - Adjusted slippage tolerance
 Update at 2025-06-12T13:07:53 - Add more test coverage
 Update at 2025-06-12T22:12:25 - WIP: integrating new pump.fun curve
+Update at 2025-06-12T13:33:24 - Added retry mechanism
