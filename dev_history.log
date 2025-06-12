@@ -742,3 +742,4 @@ Update at 2025-06-11T09:04:55 - Improved error logging
 Update at 2025-06-11T20:48:56 - Enhanced pump.fun decoding logic
 Update at 2025-06-11T17:04:31 - Fixed indexing pipeline for accounts
 Update at 2025-06-11T11:06:54 - Adjusted slippage tolerance
+Update at 2025-06-12T13:07:53 - Add more test coverage
