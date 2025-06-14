@@ -760,3 +760,4 @@ Update at 2025-06-14T12:25:13 - Minor bugfix
 Update at 2025-06-14T15:15:27 - Enhanced pump.fun decoding logic
 Update at 2025-06-14T22:04:48 - Fix edge case in transaction decoder
 Update at 2025-06-14T16:44:24 - Fix edge case in transaction decoder
+Update at 2025-06-14T12:07:51 - Implement rate limiting for RPC
