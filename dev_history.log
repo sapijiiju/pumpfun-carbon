@@ -766,3 +766,4 @@ Update at 2025-06-15T17:08:57 - Refactored bot logic
 Update at 2025-06-15T16:14:26 - Minor bugfix
 Update at 2025-06-15T11:05:12 - Fixed swap transaction issue
 Update at 2025-06-15T09:22:52 - Clean up dead code
+Update at 2025-06-16T09:21:22 - Refactored token API
