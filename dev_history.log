@@ -773,3 +773,4 @@ Update at 2025-06-18T18:55:53 - Enhanced pump.fun decoding logic
 Update at 2025-06-18T20:24:13 - Update README with pump.fun info
 Update at 2025-06-18T15:46:23 - Improved error logging
 Update at 2025-06-19T13:25:35 - Fixed swap transaction issue
+Update at 2025-06-20T17:37:12 - Refactored bot logic
