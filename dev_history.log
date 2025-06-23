@@ -793,3 +793,4 @@ Update at 2025-06-23T21:31:37 - Implement rate limiting for RPC
 Update at 2025-06-23T17:00:09 - Updated RPC endpoints
 Update at 2025-06-23T08:16:28 - Minor bugfix
 Update at 2025-06-23T13:27:17 - Update README with pump.fun info
+Update at 2025-06-23T10:18:19 - Fixed swap transaction issue
