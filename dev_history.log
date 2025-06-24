@@ -800,3 +800,4 @@ Update at 2025-06-24T21:40:22 - Fixed swap transaction issue
 Update at 2025-06-24T09:43:55 - Fixed indexing pipeline for accounts
 Update at 2025-06-24T12:55:12 - Improved error logging
 Update at 2025-06-24T20:11:47 - Updated dependencies
+Update at 2025-06-24T14:05:43 - Refactor account deletion pipe
