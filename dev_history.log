@@ -797,3 +797,4 @@ Update at 2025-06-23T10:18:19 - Fixed swap transaction issue
 Update at 2025-06-23T16:53:23 - Add more test coverage
 Update at 2025-06-24T12:18:29 - Optimized fee calculation
 Update at 2025-06-24T21:40:22 - Fixed swap transaction issue
+Update at 2025-06-24T09:43:55 - Fixed indexing pipeline for accounts
