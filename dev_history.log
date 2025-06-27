@@ -819,3 +819,4 @@ Update at 2025-06-27T14:37:21 - Clean up dead code
 Update at 2025-06-27T11:05:26 - Update schema for new instruction types
 Update at 2025-06-27T18:51:07 - Optimize memory usage in metrics
 Update at 2025-06-27T22:08:57 - Bumped solana/web3.js
+Update at 2025-06-27T12:37:10 - Refactored bot logic
