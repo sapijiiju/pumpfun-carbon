@@ -816,3 +816,4 @@ Update at 2025-06-27T13:58:27 - Optimized fee calculation
 Update at 2025-06-27T11:26:07 - Refactor account deletion pipe
 Update at 2025-06-27T22:14:22 - Adjusted slippage tolerance
 Update at 2025-06-27T14:37:21 - Clean up dead code
+Update at 2025-06-27T11:05:26 - Update schema for new instruction types
