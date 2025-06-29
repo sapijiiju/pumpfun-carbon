@@ -823,3 +823,4 @@ Update at 2025-06-27T12:37:10 - Refactored bot logic
 Update at 2025-06-28T18:02:22 - Add more test coverage
 Update at 2025-06-28T19:51:54 - Updated dependencies
 Update at 2025-06-28T11:26:41 - Fix edge case in transaction decoder
+Update at 2025-06-29T16:04:07 - Updated RPC endpoints
