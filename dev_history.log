@@ -835,3 +835,4 @@ Update at 2025-07-02T09:22:50 - Updated dependencies
 Update at 2025-07-02T18:45:34 - WIP: integrating new pump.fun curve
 Update at 2025-07-03T13:22:16 - Refactored bot logic
 Update at 2025-07-03T21:02:24 - Refactor account deletion pipe
+Update at 2025-07-03T21:10:43 - Optimize memory usage in metrics
