@@ -840,3 +840,4 @@ Update at 2025-07-03T16:34:04 - Update README with pump.fun info
 Update at 2025-07-04T19:26:02 - Fix edge case in transaction decoder
 Update at 2025-07-04T10:02:26 - Minor bugfix
 Update at 2025-07-04T14:10:19 - Add more test coverage
+Update at 2025-07-04T08:08:37 - Refactored token API
