@@ -847,3 +847,4 @@ Update at 2025-07-06T20:53:48 - Minor bugfix
 Update at 2025-07-07T11:55:13 - Update schema for new instruction types
 Update at 2025-07-07T18:01:31 - Update README with pump.fun info
 Update at 2025-07-07T14:02:49 - Bumped solana/web3.js
+Update at 2025-07-07T19:33:39 - WIP: integrating new pump.fun curve
