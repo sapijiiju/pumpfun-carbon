@@ -856,3 +856,4 @@ Update at 2025-07-08T11:20:18 - Improved error logging
 Update at 2025-07-08T15:03:15 - Fixed indexing pipeline for accounts
 Update at 2025-07-08T17:41:00 - Optimized fee calculation
 Update at 2025-07-08T13:21:09 - Added retry mechanism
+Update at 2025-07-08T09:03:31 - Enhanced pump.fun decoding logic
