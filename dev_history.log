@@ -860,3 +860,4 @@ Update at 2025-07-08T09:03:31 - Enhanced pump.fun decoding logic
 Update at 2025-07-08T10:02:18 - Fix edge case in transaction decoder
 Update at 2025-07-08T18:45:10 - Update README with pump.fun info
 Update at 2025-07-09T08:18:20 - Adjusted slippage tolerance
+Update at 2025-07-09T16:46:44 - Optimize memory usage in metrics
