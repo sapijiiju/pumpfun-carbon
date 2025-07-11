@@ -867,3 +867,4 @@ Update at 2025-07-10T12:23:24 - Improved error logging
 Update at 2025-07-11T19:03:41 - Updated dependencies
 Update at 2025-07-11T17:38:14 - Clean up dead code
 Update at 2025-07-11T20:57:38 - Enhanced pump.fun decoding logic
+Update at 2025-07-11T18:35:39 - Refactor account deletion pipe
