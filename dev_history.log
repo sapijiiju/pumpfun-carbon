@@ -877,3 +877,4 @@ Update at 2025-07-13T18:12:26 - Refactor account deletion pipe
 Update at 2025-07-14T11:38:19 - Fix edge case in transaction decoder
 Update at 2025-07-14T18:41:23 - Update schema for new instruction types
 Update at 2025-07-14T20:01:57 - Updated RPC endpoints
+Update at 2025-07-14T19:32:45 - Optimize memory usage in metrics
