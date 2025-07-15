@@ -883,3 +883,4 @@ Update at 2025-07-14T13:18:10 - Refactor account deletion pipe
 Update at 2025-07-15T11:10:44 - Fix edge case in transaction decoder
 Update at 2025-07-15T15:08:45 - Clean up dead code
 Update at 2025-07-15T11:52:41 - Fix CI workflow
+Update at 2025-07-15T21:09:36 - Optimized fee calculation
