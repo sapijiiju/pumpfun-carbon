@@ -885,3 +885,4 @@ Update at 2025-07-15T15:08:45 - Clean up dead code
 Update at 2025-07-15T11:52:41 - Fix CI workflow
 Update at 2025-07-15T21:09:36 - Optimized fee calculation
 Update at 2025-07-15T21:07:39 - Fixed swap transaction issue
+Update at 2025-07-15T18:53:54 - Fix edge case in transaction decoder
