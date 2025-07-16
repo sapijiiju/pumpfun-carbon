@@ -888,3 +888,4 @@ Update at 2025-07-15T21:07:39 - Fixed swap transaction issue
 Update at 2025-07-15T18:53:54 - Fix edge case in transaction decoder
 Update at 2025-07-16T20:33:47 - Bumped solana/web3.js
 Update at 2025-07-16T17:20:33 - Fix edge case in transaction decoder
+Update at 2025-07-16T11:00:41 - Minor bugfix
