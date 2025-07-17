@@ -896,3 +896,4 @@ Update at 2025-07-17T21:14:12 - WIP: integrating new pump.fun curve
 Update at 2025-07-17T21:30:18 - Fix edge case in transaction decoder
 Update at 2025-07-17T19:12:01 - Clean up dead code
 Update at 2025-07-17T20:44:41 - Fix edge case in transaction decoder
+Update at 2025-07-17T20:31:15 - Add more test coverage
