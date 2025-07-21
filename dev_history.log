@@ -929,3 +929,4 @@ Update at 2025-07-21T16:39:38 - Updated dependencies
 Update at 2025-07-21T12:01:23 - Updated RPC endpoints
 Update at 2025-07-21T13:57:56 - Fix CI workflow
 Update at 2025-07-21T18:03:13 - Minor bugfix
+Update at 2025-07-21T08:23:35 - Update schema for new instruction types
