@@ -941,3 +941,4 @@ Update at 2025-07-24T09:42:06 - Update schema for new instruction types
 Update at 2025-07-24T09:22:49 - Adjusted slippage tolerance
 Update at 2025-07-25T16:33:29 - Added retry mechanism
 Update at 2025-07-25T17:10:35 - Enhanced pump.fun decoding logic
+Update at 2025-07-25T21:17:26 - Update schema for new instruction types
