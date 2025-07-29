@@ -956,3 +956,4 @@ Update at 2025-07-29T09:35:01 - Updated RPC endpoints
 Update at 2025-07-29T13:50:49 - Minor bugfix
 Update at 2025-07-29T08:43:24 - Bumped solana/web3.js
 Update at 2025-07-29T18:18:25 - Adjusted slippage tolerance
+Update at 2025-07-29T11:38:32 - WIP: integrating new pump.fun curve
