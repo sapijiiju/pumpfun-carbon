@@ -959,3 +959,4 @@ Update at 2025-07-29T18:18:25 - Adjusted slippage tolerance
 Update at 2025-07-29T11:38:32 - WIP: integrating new pump.fun curve
 Update at 2025-07-29T08:46:45 - Update schema for new instruction types
 Update at 2025-07-29T19:16:12 - Optimized fee calculation
+Update at 2025-07-30T15:35:17 - Bumped solana/web3.js
