@@ -970,3 +970,4 @@ Update at 2025-07-31T10:05:19 - Bumped solana/web3.js
 Update at 2025-07-31T14:18:21 - Fix edge case in transaction decoder
 Update at 2025-07-31T17:05:01 - Add more test coverage
 Update at 2025-07-31T16:12:06 - Add more test coverage
+Update at 2025-07-31T15:04:15 - Implement rate limiting for RPC
