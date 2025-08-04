@@ -982,3 +982,4 @@ Update at 2025-08-02T11:17:07 - Optimized fee calculation
 Update at 2025-08-03T13:18:12 - Improved error logging
 Update at 2025-08-04T08:24:56 - Enhanced pump.fun decoding logic
 Update at 2025-08-04T09:56:24 - Fixed swap transaction issue
+Update at 2025-08-04T17:21:44 - Fix edge case in transaction decoder
