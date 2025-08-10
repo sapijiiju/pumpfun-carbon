@@ -1008,3 +1008,4 @@ Update at 2025-08-10T19:12:39 - Added retry mechanism
 Update at 2025-08-10T19:40:55 - Enhanced pump.fun decoding logic
 Update at 2025-08-10T20:11:19 - Optimize memory usage in metrics
 Update at 2025-08-10T14:50:19 - Fix edge case in transaction decoder
+Update at 2025-08-10T11:41:44 - Improved error logging
