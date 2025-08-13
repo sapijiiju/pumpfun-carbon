@@ -1020,3 +1020,4 @@ Update at 2025-08-11T14:31:25 - Clean up dead code
 Update at 2025-08-12T13:56:24 - Add more test coverage
 Update at 2025-08-12T17:47:39 - WIP: integrating new pump.fun curve
 Update at 2025-08-13T17:27:46 - Adjusted slippage tolerance
+Update at 2025-08-13T10:23:20 - Improved error logging
