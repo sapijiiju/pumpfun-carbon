@@ -1022,3 +1022,4 @@ Update at 2025-08-12T17:47:39 - WIP: integrating new pump.fun curve
 Update at 2025-08-13T17:27:46 - Adjusted slippage tolerance
 Update at 2025-08-13T10:23:20 - Improved error logging
 Update at 2025-08-13T19:50:44 - Fix CI workflow
+Update at 2025-08-13T11:02:36 - Clean up dead code
