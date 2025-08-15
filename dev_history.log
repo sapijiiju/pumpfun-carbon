@@ -1029,3 +1029,4 @@ Update at 2025-08-13T12:41:01 - Added retry mechanism
 Update at 2025-08-14T21:18:20 - Enhanced pump.fun decoding logic
 Update at 2025-08-14T20:54:38 - Improved error logging
 Update at 2025-08-14T22:58:09 - Fix CI workflow
+Update at 2025-08-15T11:20:00 - Fix CI workflow
