@@ -1046,3 +1046,4 @@ Update at 2025-08-17T10:06:14 - Optimized fee calculation
 Update at 2025-08-17T21:14:56 - Updated dependencies
 Update at 2025-08-17T09:04:04 - Optimized fee calculation
 Update at 2025-08-17T18:26:37 - Update schema for new instruction types
+Update at 2025-08-17T08:33:24 - Refactor account deletion pipe
