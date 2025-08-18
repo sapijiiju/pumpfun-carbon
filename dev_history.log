@@ -1053,3 +1053,4 @@ Update at 2025-08-18T18:18:29 - Bumped solana/web3.js
 Update at 2025-08-18T15:39:09 - Enhanced pump.fun decoding logic
 Update at 2025-08-18T09:17:54 - Minor bugfix
 Update at 2025-08-18T08:57:41 - Add more test coverage
+Update at 2025-08-18T20:42:19 - Improved error logging
