@@ -1050,3 +1050,4 @@ Update at 2025-08-17T08:33:24 - Refactor account deletion pipe
 Update at 2025-08-17T20:10:18 - WIP: integrating new pump.fun curve
 Update at 2025-08-18T16:29:28 - Adjusted slippage tolerance
 Update at 2025-08-18T18:18:29 - Bumped solana/web3.js
+Update at 2025-08-18T15:39:09 - Enhanced pump.fun decoding logic
