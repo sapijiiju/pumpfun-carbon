@@ -1064,3 +1064,4 @@ Update at 2025-08-19T16:50:00 - Enhanced pump.fun decoding logic
 Update at 2025-08-19T08:44:54 - Fixed indexing pipeline for accounts
 Update at 2025-08-20T09:20:21 - Added retry mechanism
 Update at 2025-08-20T14:15:27 - WIP: integrating new pump.fun curve
+Update at 2025-08-20T11:33:39 - Fix edge case in transaction decoder
