@@ -1062,3 +1062,4 @@ Update at 2025-08-19T21:02:13 - Fixed indexing pipeline for accounts
 Update at 2025-08-19T16:27:17 - Improved error logging
 Update at 2025-08-19T16:50:00 - Enhanced pump.fun decoding logic
 Update at 2025-08-19T08:44:54 - Fixed indexing pipeline for accounts
+Update at 2025-08-20T09:20:21 - Added retry mechanism
