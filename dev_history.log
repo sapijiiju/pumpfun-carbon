@@ -1076,3 +1076,4 @@ Update at 2025-08-21T15:20:44 - Refactored token API
 Update at 2025-08-21T18:46:27 - Added retry mechanism
 Update at 2025-08-21T21:28:56 - Optimized fee calculation
 Update at 2025-08-21T22:09:14 - Fixed swap transaction issue
+Update at 2025-08-22T16:22:03 - Refactor account deletion pipe
