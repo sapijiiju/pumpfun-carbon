@@ -1078,3 +1078,4 @@ Update at 2025-08-21T21:28:56 - Optimized fee calculation
 Update at 2025-08-21T22:09:14 - Fixed swap transaction issue
 Update at 2025-08-22T16:22:03 - Refactor account deletion pipe
 Update at 2025-08-22T15:52:35 - Fixed indexing pipeline for accounts
+Update at 2025-08-23T14:42:30 - Refactored token API
