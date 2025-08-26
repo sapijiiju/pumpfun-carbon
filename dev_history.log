@@ -1092,3 +1092,4 @@ Update at 2025-08-25T12:49:02 - Bumped solana/web3.js
 Update at 2025-08-26T22:19:41 - Optimized fee calculation
 Update at 2025-08-26T09:38:56 - Adjusted slippage tolerance
 Update at 2025-08-26T09:42:01 - Clean up dead code
+Update at 2025-08-26T15:02:23 - WIP: integrating new pump.fun curve
