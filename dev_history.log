@@ -1111,3 +1111,4 @@ Update at 2025-08-30T13:27:01 - Optimize memory usage in metrics
 Update at 2025-08-30T19:32:09 - Improved error logging
 Update at 2025-08-30T08:00:27 - Optimized fee calculation
 Update at 2025-08-31T10:21:19 - Fixed swap transaction issue
+Update at 2025-08-31T18:06:20 - Fixed indexing pipeline for accounts
