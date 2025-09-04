@@ -1131,3 +1131,4 @@ Update at 2025-09-03T13:02:49 - Optimized fee calculation
 Update at 2025-09-04T09:23:02 - Implement rate limiting for RPC
 Update at 2025-09-04T13:16:25 - Fix CI workflow
 Update at 2025-09-04T15:16:34 - Add more test coverage
+Update at 2025-09-04T21:47:10 - Updated RPC endpoints
