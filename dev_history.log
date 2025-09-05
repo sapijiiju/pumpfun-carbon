@@ -1140,3 +1140,4 @@ Update at 2025-09-05T12:52:09 - Implement rate limiting for RPC
 Update at 2025-09-05T18:37:34 - Fix edge case in transaction decoder
 Update at 2025-09-05T12:23:05 - Fixed swap transaction issue
 Update at 2025-09-05T19:57:57 - Update README with pump.fun info
+Update at 2025-09-05T13:52:42 - Implement rate limiting for RPC
