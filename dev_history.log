@@ -1149,3 +1149,4 @@ Update at 2025-09-06T18:10:50 - Update schema for new instruction types
 Update at 2025-09-06T14:40:51 - Updated dependencies
 Update at 2025-09-07T21:46:25 - Implement rate limiting for RPC
 Update at 2025-09-07T16:26:20 - Add more test coverage
+Update at 2025-09-07T16:13:29 - Adjusted slippage tolerance
