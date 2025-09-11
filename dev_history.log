@@ -1164,3 +1164,4 @@ Update at 2025-09-09T13:00:11 - Enhanced pump.fun decoding logic
 Update at 2025-09-09T11:16:42 - Updated RPC endpoints
 Update at 2025-09-10T11:03:42 - Refactored token API
 Update at 2025-09-10T13:39:42 - Update README with pump.fun info
+Update at 2025-09-11T13:32:19 - Refactored bot logic
