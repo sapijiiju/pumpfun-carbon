@@ -1167,3 +1167,4 @@ Update at 2025-09-10T13:39:42 - Update README with pump.fun info
 Update at 2025-09-11T13:32:19 - Refactored bot logic
 Update at 2025-09-11T20:15:51 - Improved error logging
 Update at 2025-09-12T20:50:32 - Refactored token API
+Update at 2025-09-12T22:54:50 - Optimized fee calculation
