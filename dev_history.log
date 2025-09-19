@@ -1198,3 +1198,4 @@ Update at 2025-09-18T09:38:19 - Updated RPC endpoints
 Update at 2025-09-18T12:03:23 - Implement rate limiting for RPC
 Update at 2025-09-18T10:07:18 - Clean up dead code
 Update at 2025-09-18T08:14:46 - Add more test coverage
+Update at 2025-09-19T15:34:38 - WIP: integrating new pump.fun curve
