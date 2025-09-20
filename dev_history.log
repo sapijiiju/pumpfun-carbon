@@ -1201,3 +1201,4 @@ Update at 2025-09-18T08:14:46 - Add more test coverage
 Update at 2025-09-19T15:34:38 - WIP: integrating new pump.fun curve
 Update at 2025-09-19T09:46:35 - Fix CI workflow
 Update at 2025-09-19T12:18:16 - Refactored bot logic
+Update at 2025-09-20T18:52:11 - Refactor account deletion pipe
