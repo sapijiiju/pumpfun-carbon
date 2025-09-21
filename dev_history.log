@@ -1211,3 +1211,4 @@ Update at 2025-09-20T13:25:44 - Optimize memory usage in metrics
 Update at 2025-09-20T18:54:36 - Improved error logging
 Update at 2025-09-21T15:45:55 - Update schema for new instruction types
 Update at 2025-09-21T21:12:36 - Minor bugfix
+Update at 2025-09-21T20:25:53 - Fix edge case in transaction decoder
