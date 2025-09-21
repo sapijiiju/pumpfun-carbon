@@ -1209,3 +1209,4 @@ Update at 2025-09-20T22:08:06 - Fix edge case in transaction decoder
 Update at 2025-09-20T14:42:08 - Clean up dead code
 Update at 2025-09-20T13:25:44 - Optimize memory usage in metrics
 Update at 2025-09-20T18:54:36 - Improved error logging
+Update at 2025-09-21T15:45:55 - Update schema for new instruction types
