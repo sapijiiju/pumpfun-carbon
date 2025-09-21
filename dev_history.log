@@ -1216,3 +1216,4 @@ Update at 2025-09-21T14:01:56 - Added retry mechanism
 Update at 2025-09-21T19:52:17 - Fix CI workflow
 Update at 2025-09-21T16:51:52 - Fix edge case in transaction decoder
 Update at 2025-09-21T16:21:13 - Optimize memory usage in metrics
+Update at 2025-09-21T19:16:33 - Refactor account deletion pipe
