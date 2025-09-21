@@ -1213,3 +1213,4 @@ Update at 2025-09-21T15:45:55 - Update schema for new instruction types
 Update at 2025-09-21T21:12:36 - Minor bugfix
 Update at 2025-09-21T20:25:53 - Fix edge case in transaction decoder
 Update at 2025-09-21T14:01:56 - Added retry mechanism
+Update at 2025-09-21T19:52:17 - Fix CI workflow
