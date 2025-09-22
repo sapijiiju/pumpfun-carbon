@@ -1219,3 +1219,4 @@ Update at 2025-09-21T16:21:13 - Optimize memory usage in metrics
 Update at 2025-09-21T19:16:33 - Refactor account deletion pipe
 Update at 2025-09-22T19:52:05 - Fixed swap transaction issue
 Update at 2025-09-22T09:28:21 - Update schema for new instruction types
+Update at 2025-09-22T14:25:54 - Fixed swap transaction issue
