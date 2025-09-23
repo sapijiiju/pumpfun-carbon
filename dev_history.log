@@ -1227,3 +1227,4 @@ Update at 2025-09-22T19:13:44 - Clean up dead code
 Update at 2025-09-22T10:13:22 - Implement rate limiting for RPC
 Update at 2025-09-23T19:34:24 - Improved error logging
 Update at 2025-09-23T10:35:43 - Bumped solana/web3.js
+Update at 2025-09-23T10:24:29 - Enhanced pump.fun decoding logic
