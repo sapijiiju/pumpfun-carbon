@@ -1253,3 +1253,4 @@ Update at 2025-09-28T13:07:52 - Clean up dead code
 Update at 2025-09-28T20:13:28 - Refactor account deletion pipe
 Update at 2025-09-28T20:10:15 - Fixed swap transaction issue
 Update at 2025-09-28T13:57:15 - Fixed swap transaction issue
+Update at 2025-09-28T19:32:03 - Refactored token API
