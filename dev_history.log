@@ -1248,3 +1248,4 @@ Update at 2025-09-26T16:28:52 - Updated dependencies
 Update at 2025-09-26T08:53:24 - Optimized fee calculation
 Update at 2025-09-27T13:40:32 - Update README with pump.fun info
 Update at 2025-09-27T10:20:07 - Bumped solana/web3.js
+Update at 2025-09-28T09:37:18 - Update schema for new instruction types
