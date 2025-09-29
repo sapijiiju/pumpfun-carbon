@@ -1257,3 +1257,4 @@ Update at 2025-09-28T19:32:03 - Refactored token API
 Update at 2025-09-29T12:32:50 - Fix CI workflow
 Update at 2025-09-29T15:06:28 - Update schema for new instruction types
 Update at 2025-09-29T21:26:17 - Bumped solana/web3.js
+Update at 2025-09-29T14:07:26 - Fixed indexing pipeline for accounts
