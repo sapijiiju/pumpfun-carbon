@@ -1267,3 +1267,4 @@ Update at 2025-10-01T22:23:56 - Refactor account deletion pipe
 Update at 2025-10-01T10:41:15 - Fix edge case in transaction decoder
 Update at 2025-10-01T20:38:29 - Refactored token API
 Update at 2025-10-01T15:09:10 - Optimized fee calculation
+Update at 2025-10-01T16:07:16 - Update README with pump.fun info
