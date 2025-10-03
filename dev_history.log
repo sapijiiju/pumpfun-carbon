@@ -1273,3 +1273,4 @@ Update at 2025-10-02T18:16:31 - Refactor account deletion pipe
 Update at 2025-10-03T10:31:15 - Enhanced pump.fun decoding logic
 Update at 2025-10-03T15:17:43 - Fixed swap transaction issue
 Update at 2025-10-03T08:01:28 - Updated dependencies
+Update at 2025-10-03T16:25:37 - Add more test coverage
