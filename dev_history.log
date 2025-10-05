@@ -1282,3 +1282,4 @@ Update at 2025-10-04T12:41:20 - Adjusted slippage tolerance
 Update at 2025-10-04T08:15:31 - Update README with pump.fun info
 Update at 2025-10-04T11:42:15 - Refactor account deletion pipe
 Update at 2025-10-05T08:28:00 - Fix edge case in transaction decoder
+Update at 2025-10-05T21:21:22 - Clean up dead code
