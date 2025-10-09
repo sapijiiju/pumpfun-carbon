@@ -1295,3 +1295,4 @@ Update at 2025-10-07T19:45:35 - Optimize memory usage in metrics
 Update at 2025-10-08T12:34:01 - WIP: integrating new pump.fun curve
 Update at 2025-10-08T12:07:23 - WIP: integrating new pump.fun curve
 Update at 2025-10-08T19:27:47 - Fix CI workflow
+Update at 2025-10-09T20:14:01 - Fix edge case in transaction decoder
