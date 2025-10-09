@@ -1299,3 +1299,4 @@ Update at 2025-10-09T20:14:01 - Fix edge case in transaction decoder
 Update at 2025-10-09T09:34:36 - Update schema for new instruction types
 Update at 2025-10-09T08:39:53 - Improved error logging
 Update at 2025-10-09T20:24:16 - Refactored bot logic
+Update at 2025-10-09T22:00:30 - Refactored token API
