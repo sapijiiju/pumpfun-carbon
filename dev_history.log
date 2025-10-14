@@ -1323,3 +1323,4 @@ Update at 2025-10-14T08:34:24 - Adjusted slippage tolerance
 Update at 2025-10-14T16:21:18 - Updated RPC endpoints
 Update at 2025-10-14T13:31:29 - Added retry mechanism
 Update at 2025-10-14T09:40:51 - Update README with pump.fun info
+Update at 2025-10-14T18:35:54 - WIP: integrating new pump.fun curve
