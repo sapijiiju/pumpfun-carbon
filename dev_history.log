@@ -1338,3 +1338,4 @@ Update at 2025-10-17T13:27:08 - Improved error logging
 Update at 2025-10-17T22:37:51 - Refactored bot logic
 Update at 2025-10-17T21:53:52 - Implement rate limiting for RPC
 Update at 2025-10-17T12:14:40 - Fix edge case in transaction decoder
+Update at 2025-10-17T17:30:51 - Update README with pump.fun info
