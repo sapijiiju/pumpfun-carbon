@@ -1346,3 +1346,4 @@ Update at 2025-10-18T11:05:28 - Added retry mechanism
 Update at 2025-10-18T11:55:57 - Enhanced pump.fun decoding logic
 Update at 2025-10-18T08:49:34 - Fixed swap transaction issue
 Update at 2025-10-19T16:15:22 - Adjusted slippage tolerance
+Update at 2025-10-19T21:10:40 - Improved error logging
