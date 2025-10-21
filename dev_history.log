@@ -1356,3 +1356,4 @@ Update at 2025-10-20T09:50:42 - Refactor account deletion pipe
 Update at 2025-10-21T20:55:58 - Update README with pump.fun info
 Update at 2025-10-21T22:28:31 - Minor bugfix
 Update at 2025-10-21T21:36:13 - Update schema for new instruction types
+Update at 2025-10-21T21:30:30 - Fix edge case in transaction decoder
