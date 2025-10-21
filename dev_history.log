@@ -1359,3 +1359,4 @@ Update at 2025-10-21T21:36:13 - Update schema for new instruction types
 Update at 2025-10-21T21:30:30 - Fix edge case in transaction decoder
 Update at 2025-10-21T19:50:26 - Fixed indexing pipeline for accounts
 Update at 2025-10-21T17:32:55 - Improved error logging
+Update at 2025-10-21T17:02:07 - Refactored bot logic
