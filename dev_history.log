@@ -1394,3 +1394,4 @@ Update at 2025-10-28T19:02:46 - Fixed swap transaction issue
 Update at 2025-10-28T10:57:52 - Refactor account deletion pipe
 Update at 2025-10-28T14:10:22 - WIP: integrating new pump.fun curve
 Update at 2025-10-28T16:03:23 - Fixed indexing pipeline for accounts
+Update at 2025-10-28T09:10:17 - Refactor account deletion pipe
