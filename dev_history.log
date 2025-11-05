@@ -1421,3 +1421,4 @@ Update at 2025-11-04T15:18:55 - Updated dependencies
 Update at 2025-11-04T20:50:30 - Update schema for new instruction types
 Update at 2025-11-05T08:58:54 - Fix CI workflow
 Update at 2025-11-05T19:21:46 - WIP: integrating new pump.fun curve
+Update at 2025-11-05T16:38:39 - Add more test coverage
