@@ -1428,3 +1428,4 @@ Update at 2025-11-05T08:36:06 - Clean up dead code
 Update at 2025-11-06T09:21:16 - Adjusted slippage tolerance
 Update at 2025-11-07T10:33:22 - Update README with pump.fun info
 Update at 2025-11-07T22:50:39 - Updated dependencies
+Update at 2025-11-07T22:05:31 - Refactor account deletion pipe
