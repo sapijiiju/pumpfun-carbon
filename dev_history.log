@@ -1436,3 +1436,4 @@ Update at 2025-11-08T14:34:45 - Update schema for new instruction types
 Update at 2025-11-08T08:11:05 - Bumped solana/web3.js
 Update at 2025-11-08T16:10:29 - Minor bugfix
 Update at 2025-11-08T09:29:14 - Refactored bot logic
+Update at 2025-11-08T20:29:18 - Improved error logging
