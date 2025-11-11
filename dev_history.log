@@ -1454,3 +1454,4 @@ Update at 2025-11-10T08:55:33 - Update README with pump.fun info
 Update at 2025-11-11T08:50:39 - Update schema for new instruction types
 Update at 2025-11-11T10:05:55 - Refactor account deletion pipe
 Update at 2025-11-11T16:28:54 - Bumped solana/web3.js
+Update at 2025-11-11T15:18:36 - Refactor account deletion pipe
