@@ -1466,3 +1466,4 @@ Update at 2025-11-12T10:14:54 - Fix edge case in transaction decoder
 Update at 2025-11-13T21:08:13 - Minor bugfix
 Update at 2025-11-14T17:40:34 - Clean up dead code
 Update at 2025-11-14T08:02:31 - Refactored token API
+Update at 2025-11-14T19:50:30 - Update README with pump.fun info
