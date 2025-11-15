@@ -1473,3 +1473,4 @@ Update at 2025-11-15T13:28:22 - Fixed swap transaction issue
 Update at 2025-11-15T14:36:19 - Update README with pump.fun info
 Update at 2025-11-15T12:23:10 - Fixed swap transaction issue
 Update at 2025-11-15T11:33:51 - Updated dependencies
+Update at 2025-11-15T08:52:11 - Refactor account deletion pipe
