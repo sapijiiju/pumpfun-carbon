@@ -1481,3 +1481,4 @@ Update at 2025-11-17T21:58:09 - Refactored token API
 Update at 2025-11-17T13:06:28 - Added retry mechanism
 Update at 2025-11-17T22:51:45 - Bumped solana/web3.js
 Update at 2025-11-17T16:15:37 - Adjusted slippage tolerance
+Update at 2025-11-17T21:07:13 - Fix edge case in transaction decoder
