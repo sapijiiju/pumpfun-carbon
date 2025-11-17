@@ -1483,3 +1483,4 @@ Update at 2025-11-17T22:51:45 - Bumped solana/web3.js
 Update at 2025-11-17T16:15:37 - Adjusted slippage tolerance
 Update at 2025-11-17T21:07:13 - Fix edge case in transaction decoder
 Update at 2025-11-17T14:45:02 - Update schema for new instruction types
+Update at 2025-11-17T13:03:05 - Update schema for new instruction types
