@@ -1489,3 +1489,4 @@ Update at 2025-11-19T16:34:44 - Update README with pump.fun info
 Update at 2025-11-19T19:10:22 - Bumped solana/web3.js
 Update at 2025-11-19T21:18:01 - Update schema for new instruction types
 Update at 2025-11-19T08:21:10 - Optimize memory usage in metrics
+Update at 2025-11-19T18:38:55 - Clean up dead code
