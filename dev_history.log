@@ -1491,3 +1491,4 @@ Update at 2025-11-19T21:18:01 - Update schema for new instruction types
 Update at 2025-11-19T08:21:10 - Optimize memory usage in metrics
 Update at 2025-11-19T18:38:55 - Clean up dead code
 Update at 2025-11-20T20:13:10 - Enhanced pump.fun decoding logic
+Update at 2025-11-20T15:57:14 - WIP: integrating new pump.fun curve
