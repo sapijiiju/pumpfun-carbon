@@ -1494,3 +1494,4 @@ Update at 2025-11-20T20:13:10 - Enhanced pump.fun decoding logic
 Update at 2025-11-20T15:57:14 - WIP: integrating new pump.fun curve
 Update at 2025-11-20T10:58:14 - Update schema for new instruction types
 Update at 2025-11-20T12:27:05 - Update README with pump.fun info
+Update at 2025-11-20T18:13:48 - Improved error logging
