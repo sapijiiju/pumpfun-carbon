@@ -1500,3 +1500,4 @@ Update at 2025-11-21T14:42:13 - Fixed swap transaction issue
 Update at 2025-11-21T19:12:30 - Adjusted slippage tolerance
 Update at 2025-11-21T10:18:19 - Adjusted slippage tolerance
 Update at 2025-11-21T18:54:20 - Refactored token API
+Update at 2025-11-21T11:52:48 - Fixed indexing pipeline for accounts
