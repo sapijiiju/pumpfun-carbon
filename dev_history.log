@@ -1506,3 +1506,4 @@ Update at 2025-11-21T15:57:24 - Fix edge case in transaction decoder
 Update at 2025-11-22T13:01:30 - Fix edge case in transaction decoder
 Update at 2025-11-22T17:07:51 - Optimize memory usage in metrics
 Update at 2025-11-22T11:45:41 - Minor bugfix
+Update at 2025-11-22T14:32:16 - Fix edge case in transaction decoder
