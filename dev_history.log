@@ -1524,3 +1524,4 @@ Update at 2025-11-25T22:05:17 - Refactor account deletion pipe
 Update at 2025-11-25T19:19:01 - Update schema for new instruction types
 Update at 2025-11-25T10:12:05 - Added retry mechanism
 Update at 2025-11-25T21:01:51 - Implement rate limiting for RPC
+Update at 2025-11-25T16:45:04 - Enhanced pump.fun decoding logic
