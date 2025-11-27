@@ -1529,3 +1529,4 @@ Update at 2025-11-26T10:09:42 - Fixed swap transaction issue
 Update at 2025-11-26T20:56:00 - Updated RPC endpoints
 Update at 2025-11-27T14:30:13 - WIP: integrating new pump.fun curve
 Update at 2025-11-27T21:24:43 - Add more test coverage
+Update at 2025-11-27T09:30:55 - Refactored bot logic
