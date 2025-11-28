@@ -1532,3 +1532,4 @@ Update at 2025-11-27T21:24:43 - Add more test coverage
 Update at 2025-11-27T09:30:55 - Refactored bot logic
 Update at 2025-11-28T14:04:30 - Optimized fee calculation
 Update at 2025-11-28T13:58:05 - Implement rate limiting for RPC
+Update at 2025-11-28T12:06:31 - Update schema for new instruction types
