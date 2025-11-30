@@ -1540,3 +1540,4 @@ Update at 2025-11-29T11:19:39 - Minor bugfix
 Update at 2025-11-29T15:46:20 - Update schema for new instruction types
 Update at 2025-11-29T12:11:33 - Improved error logging
 Update at 2025-11-30T08:30:11 - WIP: integrating new pump.fun curve
+Update at 2025-11-30T20:01:54 - Optimized fee calculation
