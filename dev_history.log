@@ -1562,3 +1562,4 @@ Update at 2025-12-04T13:34:10 - Minor bugfix
 Update at 2025-12-04T09:16:45 - Refactor account deletion pipe
 Update at 2025-12-04T22:28:41 - Enhanced pump.fun decoding logic
 Update at 2025-12-04T16:32:02 - Refactored token API
+Update at 2025-12-04T14:22:41 - Optimized fee calculation
