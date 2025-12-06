@@ -1569,3 +1569,4 @@ Update at 2025-12-05T18:21:35 - Fix CI workflow
 Update at 2025-12-05T15:27:48 - Clean up dead code
 Update at 2025-12-05T15:06:44 - Optimized fee calculation
 Update at 2025-12-06T18:36:08 - Update schema for new instruction types
+Update at 2025-12-06T08:53:52 - WIP: integrating new pump.fun curve
