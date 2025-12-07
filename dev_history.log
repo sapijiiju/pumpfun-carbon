@@ -1573,3 +1573,4 @@ Update at 2025-12-06T08:53:52 - WIP: integrating new pump.fun curve
 Update at 2025-12-06T17:45:48 - Refactored bot logic
 Update at 2025-12-06T10:16:29 - Fix edge case in transaction decoder
 Update at 2025-12-07T18:44:23 - Fixed indexing pipeline for accounts
+Update at 2025-12-07T11:04:35 - Implement rate limiting for RPC
