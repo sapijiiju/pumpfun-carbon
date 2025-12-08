@@ -1578,3 +1578,4 @@ Update at 2025-12-07T13:00:56 - Implement rate limiting for RPC
 Update at 2025-12-07T16:17:29 - Refactored token API
 Update at 2025-12-07T10:01:47 - Clean up dead code
 Update at 2025-12-07T18:12:48 - Implement rate limiting for RPC
+Update at 2025-12-08T20:25:42 - Updated RPC endpoints
