@@ -1603,3 +1603,4 @@ Update at 2025-12-12T12:45:55 - Update README with pump.fun info
 Update at 2025-12-12T19:13:15 - Updated RPC endpoints
 Update at 2025-12-12T15:02:42 - Implement rate limiting for RPC
 Update at 2025-12-12T17:16:46 - Fixed indexing pipeline for accounts
+Update at 2025-12-12T09:26:58 - Refactor account deletion pipe
