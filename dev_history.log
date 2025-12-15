@@ -1616,3 +1616,4 @@ Update at 2025-12-14T20:05:27 - Fix CI workflow
 Update at 2025-12-14T13:09:46 - Bumped solana/web3.js
 Update at 2025-12-14T16:44:27 - Fixed indexing pipeline for accounts
 Update at 2025-12-15T18:11:06 - Fixed swap transaction issue
+Update at 2025-12-15T21:17:12 - Improved error logging
