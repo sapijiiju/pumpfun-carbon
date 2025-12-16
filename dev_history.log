@@ -1625,3 +1625,4 @@ Update at 2025-12-15T11:12:05 - Enhanced pump.fun decoding logic
 Update at 2025-12-16T09:55:25 - Fixed swap transaction issue
 Update at 2025-12-16T15:16:10 - Improved error logging
 Update at 2025-12-16T18:41:04 - Clean up dead code
+Update at 2025-12-16T12:56:21 - WIP: integrating new pump.fun curve
