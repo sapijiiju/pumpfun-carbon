@@ -1637,3 +1637,4 @@ Update at 2025-12-18T11:12:03 - Improved error logging
 Update at 2025-12-18T21:40:23 - Added retry mechanism
 Update at 2025-12-18T08:57:03 - Adjusted slippage tolerance
 Update at 2025-12-19T21:10:57 - Fix CI workflow
+Update at 2025-12-19T18:28:29 - Update schema for new instruction types
