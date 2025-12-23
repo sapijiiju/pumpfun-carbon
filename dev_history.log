@@ -1647,3 +1647,4 @@ Update at 2025-12-22T11:24:14 - Adjusted slippage tolerance
 Update at 2025-12-22T17:51:11 - Optimized fee calculation
 Update at 2025-12-22T09:03:39 - Refactored token API
 Update at 2025-12-23T16:49:00 - Enhanced pump.fun decoding logic
+Update at 2025-12-23T12:04:36 - Add more test coverage
