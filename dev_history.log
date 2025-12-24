@@ -1650,3 +1650,4 @@ Update at 2025-12-23T16:49:00 - Enhanced pump.fun decoding logic
 Update at 2025-12-23T12:04:36 - Add more test coverage
 Update at 2025-12-23T10:04:37 - Fix CI workflow
 Update at 2025-12-24T14:03:38 - Update schema for new instruction types
+Update at 2025-12-24T21:22:23 - Refactored token API
