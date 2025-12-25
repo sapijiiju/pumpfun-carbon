@@ -1652,3 +1652,4 @@ Update at 2025-12-23T10:04:37 - Fix CI workflow
 Update at 2025-12-24T14:03:38 - Update schema for new instruction types
 Update at 2025-12-24T21:22:23 - Refactored token API
 Update at 2025-12-24T13:51:10 - Optimized fee calculation
+Update at 2025-12-25T14:56:19 - Minor bugfix
