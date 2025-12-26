@@ -1655,3 +1655,4 @@ Update at 2025-12-24T13:51:10 - Optimized fee calculation
 Update at 2025-12-25T14:56:19 - Minor bugfix
 Update at 2025-12-25T10:47:16 - Fixed indexing pipeline for accounts
 Update at 2025-12-25T21:13:00 - Clean up dead code
+Update at 2025-12-26T14:55:29 - Implement rate limiting for RPC
