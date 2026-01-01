@@ -1677,3 +1677,4 @@ Update at 2025-12-30T17:08:52 - Enhanced pump.fun decoding logic
 Update at 2025-12-30T19:21:26 - Fixed indexing pipeline for accounts
 Update at 2025-12-31T14:07:00 - Added retry mechanism
 Update at 2025-12-31T21:28:01 - Added retry mechanism
+Update at 2026-01-01T19:30:27 - Adjusted slippage tolerance
