@@ -1694,3 +1694,4 @@ Update at 2026-01-05T15:33:47 - Clean up dead code
 Update at 2026-01-05T16:25:56 - Added retry mechanism
 Update at 2026-01-05T10:37:27 - Optimized fee calculation
 Update at 2026-01-05T08:34:46 - Fix CI workflow
+Update at 2026-01-05T21:04:18 - Update README with pump.fun info
