@@ -1699,3 +1699,4 @@ Update at 2026-01-06T09:49:21 - Bumped solana/web3.js
 Update at 2026-01-06T12:41:01 - Fixed indexing pipeline for accounts
 Update at 2026-01-06T12:32:51 - Refactored token API
 Update at 2026-01-06T08:12:26 - Add more test coverage
+Update at 2026-01-06T13:27:33 - Fixed swap transaction issue
