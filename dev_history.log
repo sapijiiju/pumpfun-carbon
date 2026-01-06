@@ -1696,3 +1696,4 @@ Update at 2026-01-05T10:37:27 - Optimized fee calculation
 Update at 2026-01-05T08:34:46 - Fix CI workflow
 Update at 2026-01-05T21:04:18 - Update README with pump.fun info
 Update at 2026-01-06T09:49:21 - Bumped solana/web3.js
+Update at 2026-01-06T12:41:01 - Fixed indexing pipeline for accounts
