@@ -1713,3 +1713,4 @@ Update at 2026-01-09T16:28:49 - Update README with pump.fun info
 Update at 2026-01-09T14:08:08 - Implement rate limiting for RPC
 Update at 2026-01-09T10:04:57 - Bumped solana/web3.js
 Update at 2026-01-09T20:48:23 - Bumped solana/web3.js
+Update at 2026-01-09T12:54:05 - Clean up dead code
