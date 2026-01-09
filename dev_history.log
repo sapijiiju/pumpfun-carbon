@@ -1710,3 +1710,4 @@ Update at 2026-01-08T19:27:31 - Implement rate limiting for RPC
 Update at 2026-01-08T14:35:56 - WIP: integrating new pump.fun curve
 Update at 2026-01-08T15:18:13 - Minor bugfix
 Update at 2026-01-09T16:28:49 - Update README with pump.fun info
+Update at 2026-01-09T14:08:08 - Implement rate limiting for RPC
