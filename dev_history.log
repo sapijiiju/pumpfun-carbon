@@ -1727,3 +1727,4 @@ Update at 2026-01-13T19:35:29 - Implement rate limiting for RPC
 Update at 2026-01-13T09:12:48 - Implement rate limiting for RPC
 Update at 2026-01-13T17:06:09 - Enhanced pump.fun decoding logic
 Update at 2026-01-13T20:23:00 - Bumped solana/web3.js
+Update at 2026-01-13T20:06:21 - Refactor account deletion pipe
