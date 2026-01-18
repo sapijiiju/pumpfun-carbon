@@ -1737,3 +1737,4 @@ Update at 2026-01-15T17:34:40 - Refactor account deletion pipe
 Update at 2026-01-15T19:35:49 - Improved error logging
 Update at 2026-01-17T21:16:00 - Enhanced pump.fun decoding logic
 Update at 2026-01-18T15:13:33 - Refactored token API
+Update at 2026-01-18T11:19:53 - WIP: integrating new pump.fun curve
