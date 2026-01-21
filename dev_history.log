@@ -1752,3 +1752,4 @@ Update at 2026-01-21T18:15:05 - Bumped solana/web3.js
 Update at 2026-01-21T13:47:29 - Enhanced pump.fun decoding logic
 Update at 2026-01-21T09:43:02 - Fixed indexing pipeline for accounts
 Update at 2026-01-21T15:42:35 - Implement rate limiting for RPC
+Update at 2026-01-21T15:18:48 - WIP: integrating new pump.fun curve
