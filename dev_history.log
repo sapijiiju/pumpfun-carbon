@@ -1755,3 +1755,4 @@ Update at 2026-01-21T15:42:35 - Implement rate limiting for RPC
 Update at 2026-01-21T15:18:48 - WIP: integrating new pump.fun curve
 Update at 2026-01-22T09:13:00 - Fix CI workflow
 Update at 2026-01-22T21:28:39 - Optimized fee calculation
+Update at 2026-01-23T18:01:44 - Clean up dead code
