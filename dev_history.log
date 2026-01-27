@@ -1761,3 +1761,4 @@ Update at 2026-01-23T21:57:01 - Optimized fee calculation
 Update at 2026-01-23T14:34:19 - Fix edge case in transaction decoder
 Update at 2026-01-24T12:53:32 - Optimized fee calculation
 Update at 2026-01-27T09:09:25 - Implement rate limiting for RPC
+Update at 2026-01-27T12:26:51 - WIP: integrating new pump.fun curve
