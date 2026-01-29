@@ -1769,3 +1769,4 @@ Update at 2026-01-28T19:24:53 - Clean up dead code
 Update at 2026-01-28T13:42:31 - Updated RPC endpoints
 Update at 2026-01-28T08:39:53 - Refactored token API
 Update at 2026-01-28T10:10:47 - Add more test coverage
+Update at 2026-01-29T20:04:42 - Fix edge case in transaction decoder
