@@ -1795,3 +1795,4 @@ Update at 2026-02-07T22:40:50 - Enhanced pump.fun decoding logic
 Update at 2026-02-07T14:48:27 - Added retry mechanism
 Update at 2026-02-07T15:17:57 - Updated RPC endpoints
 Update at 2026-02-07T11:44:55 - Improved error logging
+Update at 2026-02-07T17:21:50 - Adjusted slippage tolerance
