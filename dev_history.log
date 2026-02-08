@@ -1800,3 +1800,4 @@ Update at 2026-02-08T19:35:20 - Fixed swap transaction issue
 Update at 2026-02-08T12:28:21 - Updated dependencies
 Update at 2026-02-08T11:34:37 - Optimized fee calculation
 Update at 2026-02-08T19:40:47 - Clean up dead code
+Update at 2026-02-08T08:08:08 - Improved error logging
