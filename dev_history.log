@@ -1804,3 +1804,4 @@ Update at 2026-02-08T08:08:08 - Improved error logging
 Update at 2026-02-09T11:02:05 - Refactored token API
 Update at 2026-02-09T20:16:10 - Update schema for new instruction types
 Update at 2026-02-09T12:36:09 - Add more test coverage
+Update at 2026-02-09T10:50:03 - Clean up dead code
