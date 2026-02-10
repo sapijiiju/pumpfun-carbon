@@ -1808,3 +1808,4 @@ Update at 2026-02-09T10:50:03 - Clean up dead code
 Update at 2026-02-09T18:52:00 - WIP: integrating new pump.fun curve
 Update at 2026-02-10T11:57:12 - Improved error logging
 Update at 2026-02-10T16:48:39 - Add more test coverage
+Update at 2026-02-10T14:27:14 - Refactor account deletion pipe
