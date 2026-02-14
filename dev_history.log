@@ -1819,3 +1819,4 @@ Update at 2026-02-11T15:47:14 - Fixed indexing pipeline for accounts
 Update at 2026-02-12T11:44:20 - Update README with pump.fun info
 Update at 2026-02-12T19:47:38 - Fixed indexing pipeline for accounts
 Update at 2026-02-12T19:24:51 - Implement rate limiting for RPC
+Update at 2026-02-14T18:01:12 - Add more test coverage
