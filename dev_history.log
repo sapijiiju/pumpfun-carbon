@@ -1831,3 +1831,4 @@ Update at 2026-02-16T17:25:54 - WIP: integrating new pump.fun curve
 Update at 2026-02-16T16:40:56 - WIP: integrating new pump.fun curve
 Update at 2026-02-16T20:23:17 - Updated RPC endpoints
 Update at 2026-02-17T14:24:54 - Implement rate limiting for RPC
+Update at 2026-02-17T09:38:14 - Refactor account deletion pipe
