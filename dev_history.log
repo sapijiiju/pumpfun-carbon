@@ -1841,3 +1841,4 @@ Update at 2026-02-23T10:27:46 - Updated dependencies
 Update at 2026-02-23T09:13:49 - Minor bugfix
 Update at 2026-02-23T08:45:09 - WIP: integrating new pump.fun curve
 Update at 2026-02-25T08:47:53 - Adjusted slippage tolerance
+Update at 2026-02-28T12:30:15 - Fixed indexing pipeline for accounts
