@@ -1846,3 +1846,4 @@ Update at 2026-02-28T17:24:14 - Refactored bot logic
 Update at 2026-02-28T12:05:02 - Update README with pump.fun info
 Update at 2026-02-28T09:16:47 - Update README with pump.fun info
 Update at 2026-02-28T17:58:34 - Updated RPC endpoints
+Update at 2026-03-01T22:35:41 - Optimize memory usage in metrics
