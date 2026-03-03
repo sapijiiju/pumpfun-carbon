@@ -1854,3 +1854,4 @@ Update at 2026-03-02T11:33:56 - Refactor account deletion pipe
 Update at 2026-03-02T17:42:29 - Added retry mechanism
 Update at 2026-03-03T08:08:26 - Updated dependencies
 Update at 2026-03-03T21:08:36 - Enhanced pump.fun decoding logic
+Update at 2026-03-03T19:54:12 - Optimize memory usage in metrics
