@@ -1865,3 +1865,4 @@ Update at 2026-03-05T17:36:16 - Implement rate limiting for RPC
 Update at 2026-03-05T13:14:19 - Fix CI workflow
 Update at 2026-03-05T11:48:57 - Optimized fee calculation
 Update at 2026-03-07T17:35:46 - Refactored bot logic
+Update at 2026-03-07T21:21:54 - WIP: integrating new pump.fun curve
