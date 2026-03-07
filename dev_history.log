@@ -1867,3 +1867,4 @@ Update at 2026-03-05T11:48:57 - Optimized fee calculation
 Update at 2026-03-07T17:35:46 - Refactored bot logic
 Update at 2026-03-07T21:21:54 - WIP: integrating new pump.fun curve
 Update at 2026-03-07T22:31:35 - Update schema for new instruction types
+Update at 2026-03-07T09:29:02 - Refactored bot logic
