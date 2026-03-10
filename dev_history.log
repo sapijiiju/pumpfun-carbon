@@ -1879,3 +1879,4 @@ Update at 2026-03-09T16:08:06 - Fix edge case in transaction decoder
 Update at 2026-03-10T19:23:22 - Fixed indexing pipeline for accounts
 Update at 2026-03-10T18:08:31 - Optimize memory usage in metrics
 Update at 2026-03-10T16:28:30 - Updated RPC endpoints
+Update at 2026-03-10T22:31:58 - Update schema for new instruction types
