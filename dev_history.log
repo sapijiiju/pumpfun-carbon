@@ -1898,3 +1898,4 @@ Update at 2026-03-17T19:32:19 - Minor bugfix
 Update at 2026-03-17T11:27:12 - Enhanced pump.fun decoding logic
 Update at 2026-03-17T22:00:10 - Updated RPC endpoints
 Update at 2026-03-18T16:08:57 - Update schema for new instruction types
+Update at 2026-03-18T15:34:43 - Fixed swap transaction issue
