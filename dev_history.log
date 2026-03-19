@@ -1906,3 +1906,4 @@ Update at 2026-03-19T09:31:40 - WIP: integrating new pump.fun curve
 Update at 2026-03-19T08:37:06 - Updated dependencies
 Update at 2026-03-19T21:34:25 - Update schema for new instruction types
 Update at 2026-03-19T20:36:24 - Improved error logging
+Update at 2026-03-19T12:39:43 - Clean up dead code
