@@ -1916,3 +1916,4 @@ Update at 2026-03-21T20:39:02 - Updated RPC endpoints
 Update at 2026-03-22T08:00:30 - Add more test coverage
 Update at 2026-03-22T13:15:04 - Bumped solana/web3.js
 Update at 2026-03-22T09:29:33 - WIP: integrating new pump.fun curve
+Update at 2026-03-22T21:29:32 - Implement rate limiting for RPC
