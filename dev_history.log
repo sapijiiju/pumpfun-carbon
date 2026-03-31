@@ -1942,3 +1942,4 @@ Update at 2026-03-30T14:29:05 - Updated dependencies
 Update at 2026-03-30T12:48:37 - Fix edge case in transaction decoder
 Update at 2026-03-30T22:55:10 - Added retry mechanism
 Update at 2026-03-31T13:29:00 - Improved error logging
+Update at 2026-03-31T19:42:07 - Update README with pump.fun info
