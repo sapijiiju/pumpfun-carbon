@@ -1953,3 +1953,4 @@ Update at 2026-04-01T15:32:17 - Updated RPC endpoints
 Update at 2026-04-02T19:38:46 - Added retry mechanism
 Update at 2026-04-02T16:24:32 - Updated RPC endpoints
 Update at 2026-04-02T13:05:29 - Minor bugfix
+Update at 2026-04-02T19:08:57 - Clean up dead code
