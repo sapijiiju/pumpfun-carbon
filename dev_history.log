@@ -1956,3 +1956,4 @@ Update at 2026-04-02T13:05:29 - Minor bugfix
 Update at 2026-04-02T19:08:57 - Clean up dead code
 Update at 2026-04-03T09:45:57 - Updated RPC endpoints
 Update at 2026-04-03T19:44:45 - Enhanced pump.fun decoding logic
+Update at 2026-04-03T17:57:28 - Refactored bot logic
