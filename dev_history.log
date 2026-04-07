@@ -1966,3 +1966,4 @@ Update at 2026-04-06T15:31:28 - Optimized fee calculation
 Update at 2026-04-06T18:26:12 - Added retry mechanism
 Update at 2026-04-06T13:19:00 - Optimized fee calculation
 Update at 2026-04-07T08:06:57 - Improved error logging
+Update at 2026-04-07T17:52:29 - Fix edge case in transaction decoder
