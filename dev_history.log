@@ -1970,3 +1970,4 @@ Update at 2026-04-07T17:52:29 - Fix edge case in transaction decoder
 Update at 2026-04-08T16:54:26 - Fixed indexing pipeline for accounts
 Update at 2026-04-09T16:04:22 - Refactored bot logic
 Update at 2026-04-09T16:37:20 - Optimize memory usage in metrics
+Update at 2026-04-09T16:17:22 - Update README with pump.fun info
