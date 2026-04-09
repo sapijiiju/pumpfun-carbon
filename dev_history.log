@@ -1972,3 +1972,4 @@ Update at 2026-04-09T16:04:22 - Refactored bot logic
 Update at 2026-04-09T16:37:20 - Optimize memory usage in metrics
 Update at 2026-04-09T16:17:22 - Update README with pump.fun info
 Update at 2026-04-09T15:05:05 - Fix CI workflow
+Update at 2026-04-09T13:54:29 - Update schema for new instruction types
