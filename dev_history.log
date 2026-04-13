@@ -1978,3 +1978,4 @@ Update at 2026-04-10T10:33:06 - Fixed swap transaction issue
 Update at 2026-04-11T16:35:21 - Fix CI workflow
 Update at 2026-04-11T17:38:49 - Fixed swap transaction issue
 Update at 2026-04-13T09:19:36 - Implement rate limiting for RPC
+Update at 2026-04-13T12:57:27 - Refactored token API
