@@ -1989,3 +1989,4 @@ Update at 2026-04-14T17:19:57 - Updated dependencies
 Update at 2026-04-14T10:33:55 - Fix edge case in transaction decoder
 Update at 2026-04-15T21:50:53 - Fix CI workflow
 Update at 2026-04-15T09:25:45 - Fix CI workflow
+Update at 2026-04-15T15:12:35 - Refactored token API
