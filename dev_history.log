@@ -1992,3 +1992,4 @@ Update at 2026-04-15T09:25:45 - Fix CI workflow
 Update at 2026-04-15T15:12:35 - Refactored token API
 Update at 2026-04-15T17:35:22 - Refactor account deletion pipe
 Update at 2026-04-15T19:20:29 - Add more test coverage
+Update at 2026-04-16T18:18:04 - Update README with pump.fun info
