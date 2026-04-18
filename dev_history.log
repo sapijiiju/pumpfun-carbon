@@ -1998,3 +1998,4 @@ Update at 2026-04-17T21:31:57 - Refactored bot logic
 Update at 2026-04-17T14:06:14 - Bumped solana/web3.js
 Update at 2026-04-17T21:29:07 - Updated RPC endpoints
 Update at 2026-04-18T16:13:49 - Update README with pump.fun info
+Update at 2026-04-18T21:51:31 - Optimized fee calculation
