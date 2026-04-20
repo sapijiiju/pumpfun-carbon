@@ -2008,3 +2008,4 @@ Update at 2026-04-19T21:29:32 - Implement rate limiting for RPC
 Update at 2026-04-19T11:02:47 - Improved error logging
 Update at 2026-04-19T22:23:53 - Update schema for new instruction types
 Update at 2026-04-20T09:37:41 - Fix CI workflow
+Update at 2026-04-20T19:21:16 - Fixed indexing pipeline for accounts
