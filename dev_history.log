@@ -2014,3 +2014,4 @@ Update at 2026-04-20T14:30:30 - Optimize memory usage in metrics
 Update at 2026-04-20T08:11:47 - Minor bugfix
 Update at 2026-04-20T08:42:58 - Refactored bot logic
 Update at 2026-04-21T18:39:31 - Add more test coverage
+Update at 2026-04-21T20:48:25 - WIP: integrating new pump.fun curve
