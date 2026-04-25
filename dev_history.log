@@ -2028,3 +2028,4 @@ Update at 2026-04-25T21:36:16 - Adjusted slippage tolerance
 Update at 2026-04-25T14:32:52 - Refactor account deletion pipe
 Update at 2026-04-25T21:38:10 - Refactored bot logic
 Update at 2026-04-25T12:47:51 - Update README with pump.fun info
+Update at 2026-04-25T17:47:29 - Fixed indexing pipeline for accounts
