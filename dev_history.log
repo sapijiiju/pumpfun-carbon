@@ -2036,3 +2036,4 @@ Update at 2026-04-27T19:19:51 - Fixed indexing pipeline for accounts
 Update at 2026-04-27T17:03:55 - Updated RPC endpoints
 Update at 2026-04-27T16:09:17 - Fix edge case in transaction decoder
 Update at 2026-04-27T11:15:25 - Improved error logging
+Update at 2026-04-27T08:35:05 - WIP: integrating new pump.fun curve
