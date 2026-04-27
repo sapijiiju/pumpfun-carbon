@@ -2031,3 +2031,4 @@ Update at 2026-04-25T12:47:51 - Update README with pump.fun info
 Update at 2026-04-25T17:47:29 - Fixed indexing pipeline for accounts
 Update at 2026-04-26T11:38:12 - Added retry mechanism
 Update at 2026-04-26T15:36:15 - WIP: integrating new pump.fun curve
+Update at 2026-04-27T10:03:08 - Improved error logging
