@@ -2033,3 +2033,4 @@ Update at 2026-04-26T11:38:12 - Added retry mechanism
 Update at 2026-04-26T15:36:15 - WIP: integrating new pump.fun curve
 Update at 2026-04-27T10:03:08 - Improved error logging
 Update at 2026-04-27T19:19:51 - Fixed indexing pipeline for accounts
+Update at 2026-04-27T17:03:55 - Updated RPC endpoints
