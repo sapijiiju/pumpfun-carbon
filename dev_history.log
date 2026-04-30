@@ -2044,3 +2044,4 @@ Update at 2026-04-30T09:47:10 - WIP: integrating new pump.fun curve
 Update at 2026-04-30T15:54:35 - Fixed indexing pipeline for accounts
 Update at 2026-04-30T18:26:38 - Optimized fee calculation
 Update at 2026-04-30T11:06:22 - Clean up dead code
+Update at 2026-04-30T18:02:00 - Adjusted slippage tolerance
