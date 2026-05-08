@@ -2048,3 +2048,4 @@ Update at 2026-04-30T18:02:00 - Adjusted slippage tolerance
 Update at 2026-05-01T11:20:07 - Add more test coverage
 Update at 2026-05-06T13:11:26 - Updated RPC endpoints
 Update at 2026-05-07T21:41:15 - Improved error logging
+Update at 2026-05-08T16:37:55 - Update schema for new instruction types
