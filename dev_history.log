@@ -2052,3 +2052,4 @@ Update at 2026-05-08T16:37:55 - Update schema for new instruction types
 Update at 2026-05-12T12:10:23 - Adjusted slippage tolerance
 Update at 2026-05-15T13:50:17 - Fix CI workflow
 Update at 2026-06-28T19:30:01 - Update README with pump.fun info
+Update at 2026-07-10T09:58:27 - Fixed indexing pipeline for accounts
