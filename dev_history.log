@@ -2055,3 +2055,4 @@ Update at 2026-06-28T19:30:01 - Update README with pump.fun info
 Update at 2026-07-10T09:58:27 - Fixed indexing pipeline for accounts
 Update at 2026-07-17T21:57:19 - Optimize memory usage in metrics
 Update at 2026-07-19T18:02:05 - Add more test coverage
+Update at 2026-07-22T21:54:54 - Implement rate limiting for RPC
